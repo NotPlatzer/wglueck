@@ -1,0 +1,87 @@
+---
+title: Kontakt & Hilfe
+description: So erreichst du das WGlück-Team – Kontaktformular (Demo), E-Mail, Telefon, Adresse und Geschäftszeiten.
+scripts: form-validate.js contact.js
+---
+<div class="container">
+  <h1>Kontakt &amp; Hilfe</h1>
+  <p class="lead">Fragen zur App, zu deiner Bestellung oder zur Studentenheim-Lizenz? Schreib uns – wir antworten werktags innerhalb von 24 Stunden.</p>
+
+  <div class="grid grid--2">
+    <div>
+      <h2 id="formular-titel">Nachricht schreiben</h2>
+      <noscript><p class="notice">Das Kontaktformular ist eine Demo und benötigt JavaScript. Du erreichst uns (fiktiv) auch per E-Mail oder Telefon – siehe rechts bzw. unten.</p></noscript>
+
+      <div class="success-box" id="contact-success" hidden>
+        <h2 tabindex="-1">Danke für deine Nachricht!</h2>
+        <p>Das ist eine Demo: Deine Nachricht wurde <strong>nicht</strong> gesendet und nicht gespeichert. Im echten Betrieb würden wir dir innerhalb von 24 Stunden (werktags) antworten.</p>
+      </div>
+
+      <form class="form js-only" id="contact-form" action="#" method="post" aria-labelledby="formular-titel">
+        <div class="error-summary" tabindex="-1" hidden></div>
+        <p>Felder mit <span class="req" aria-hidden="true">*</span> sind Pflichtfelder.</p>
+        <div class="field">
+          <label for="ct-name">Name <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+          <input type="text" id="ct-name" name="name" autocomplete="name" required aria-describedby="ct-name-error">
+          <span class="error-message" id="ct-name-error"></span>
+        </div>
+        <div class="field">
+          <label for="ct-email">E-Mail-Adresse <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+          <span class="hint" id="ct-email-hint">Nur für unsere Antwort.</span>
+          <input type="email" id="ct-email" name="email" autocomplete="email" required aria-describedby="ct-email-hint ct-email-error">
+          <span class="error-message" id="ct-email-error"></span>
+        </div>
+        <div class="field">
+          <label for="ct-subject">Betreff <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+          <select id="ct-subject" name="betreff" required aria-describedby="ct-subject-error">
+            <option value="">Bitte wählen …</option>
+            <option value="app">Frage zur App</option>
+            <option value="bestellung">Bestellung, Rechnung oder Abo</option>
+            <option value="studentenheim">Angebot Studentenheim-Lizenz</option>
+            <option value="barriere">Barriere melden</option>
+            <option value="datenschutz">Datenschutz-Anfrage</option>
+            <option value="sonstiges">Sonstiges</option>
+          </select>
+          <span class="error-message" id="ct-subject-error"></span>
+        </div>
+        <div class="field">
+          <label for="ct-message">Nachricht <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+          <span class="hint" id="ct-message-hint">Mindestens 10 Zeichen.</span>
+          <textarea id="ct-message" name="nachricht" rows="7" required aria-describedby="ct-message-hint ct-message-error"></textarea>
+          <span class="error-message" id="ct-message-error"></span>
+        </div>
+        <p class="muted" id="ct-privacy">[Platzhalter: Datenschutz-Hinweis zum Kontaktformular – Text folgt.]</p>
+        <button class="btn" type="submit" aria-describedby="ct-privacy">Nachricht senden (Demo)</button>
+      </form>
+    </div>
+
+    <div>
+      <h2>So erreichst du uns</h2>
+      <p class="notice notice--accent">Alle Kontaktdaten sind fiktiv (Studienprojekt). Die Domain <code>.example</code> ist für Beispiele reserviert – E-Mails kommen nicht an.</p>
+      <dl class="dl-grid">
+        <dt>E-Mail</dt><dd><a href="mailto:kontakt@wglueck.example">kontakt@wglueck.example</a></dd>
+        <dt>Telefon</dt><dd><a href="tel:+4310000000">+43&nbsp;1&nbsp;000&nbsp;00&nbsp;00</a></dd>
+        <dt>Adresse</dt><dd><address>WGlück GmbH<br>Musterhofgasse 12/3<br>1050 Wien, Österreich</address></dd>
+      </dl>
+
+      <h3>Geschäftszeiten</h3>
+      <table>
+        <caption class="visually-hidden">Geschäftszeiten des Supports</caption>
+        <thead><tr><th scope="col">Tag</th><th scope="col">Telefon-Support</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Montag bis Donnerstag</th><td>9:00–17:00 Uhr</td></tr>
+          <tr><th scope="row">Freitag</th><td>9:00–13:00 Uhr</td></tr>
+          <tr><th scope="row">Samstag, Sonntag, Feiertage</th><td>geschlossen</td></tr>
+        </tbody>
+      </table>
+      <p>E-Mails beantworten wir werktags innerhalb von 24 Stunden.</p>
+
+      <h3>Schnelle Hilfe</h3>
+      <ul>
+        <li><a href="lizenz.html">Lizenzbedingungen (EULA)</a></li>
+        <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+        <li><a href="kontakt.html?betreff=barriere">Barriere melden</a></li>
+      </ul>
+    </div>
+  </div>
+</div>

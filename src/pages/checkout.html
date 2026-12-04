@@ -1,0 +1,68 @@
+---
+title: Kasse (Demo)
+description: Demo-Checkout von WGlück – Name, E-Mail, Zahlungsart und Lizenzbedingungen. Es wird nichts gesendet und nichts bezahlt.
+scripts: form-validate.js checkout.js
+---
+<div class="container">
+  <h1>Kasse (Demo)</h1>
+  <div class="notice notice--accent">
+    <p><strong>Demo-Checkout:</strong> Es werden keine Zahlungsdaten abgefragt, nichts gesendet und nichts abgebucht. Name und E-Mail-Adresse werden nur in diesem Formular geprüft und nicht gespeichert.</p>
+  </div>
+  <noscript><p class="notice">Der Demo-Checkout benötigt JavaScript. Ohne JavaScript wird kein Formular angezeigt und es werden keine Daten verarbeitet.</p></noscript>
+
+  <div id="checkout-empty" hidden>
+    <p>Dein Warenkorb ist leer. Lege zuerst ein Paket in den Warenkorb.</p>
+    <p><a class="btn" href="shop.html">Zum Shop</a></p>
+  </div>
+
+  <section id="order-summary" class="card js-only" aria-labelledby="summary-title">
+    <h2 id="summary-title">Deine Bestellung</h2>
+    <ul></ul>
+    <p><strong>Gesamt (inkl. 20 % USt.): <span data-total></span></strong></p>
+    <p><a href="warenkorb.html">Warenkorb bearbeiten</a></p>
+  </section>
+
+  <form class="form js-only" id="checkout-form" action="#" method="post">
+    <div class="error-summary" tabindex="-1" hidden></div>
+    <p>Felder mit <span class="req" aria-hidden="true">*</span> sind Pflichtfelder.</p>
+
+    <fieldset>
+      <legend>Deine Angaben</legend>
+      <div class="field">
+        <label for="co-name">Vor- und Nachname <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+        <input type="text" id="co-name" name="name" autocomplete="name" required aria-describedby="co-name-error">
+        <span class="error-message" id="co-name-error"></span>
+      </div>
+      <div class="field">
+        <label for="co-email">E-Mail-Adresse <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+        <span class="hint" id="co-email-hint">An diese Adresse würden Rechnung und Zugangslink gesendet.</span>
+        <input type="email" id="co-email" name="email" autocomplete="email" required aria-describedby="co-email-hint co-email-error">
+        <span class="error-message" id="co-email-error"></span>
+      </div>
+    </fieldset>
+
+    <fieldset aria-describedby="co-pay-hint co-pay-card-error">
+      <legend>Zahlungsart <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></legend>
+      <span class="hint" id="co-pay-hint">Im echten Betrieb würdest du zum Zahlungsdienstleister weitergeleitet. Hier werden keine Kartendaten abgefragt.</span>
+      <div class="choice"><input type="radio" id="co-pay-card" name="zahlungsart" value="karte" data-label="Kreditkarte (Demo)" required><label for="co-pay-card">Kreditkarte (Demo)</label></div>
+      <div class="choice"><input type="radio" id="co-pay-paypal" name="zahlungsart" value="paypal" data-label="PayPal (Demo)"><label for="co-pay-paypal">PayPal (Demo)</label></div>
+      <div class="choice"><input type="radio" id="co-pay-invoice" name="zahlungsart" value="rechnung" data-label="Rechnung (Demo)"><label for="co-pay-invoice">Rechnung (Demo)</label></div>
+      <span class="error-message" id="co-pay-card-error"></span>
+    </fieldset>
+
+    <fieldset>
+      <legend>Bedingungen</legend>
+      <div class="field">
+        <div class="choice">
+          <input type="checkbox" id="co-eula" name="eula" required aria-describedby="co-eula-error">
+          <label for="co-eula">Ich akzeptiere die <a href="lizenz.html">Lizenzbedingungen (EULA)</a>. <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+        </div>
+        <span class="error-message" id="co-eula-error"></span>
+      </div>
+      <p class="notice notice--todo">[Platzhalter: weitere rechtliche Hinweise oder Zustimmungen vor dem Kauf – Text folgt.]</p>
+    </fieldset>
+
+    <p class="muted">[Platzhalter: Datenschutz-Hinweis zur Bestellung – Text folgt.]</p>
+    <button class="btn" type="submit">Zahlungspflichtig bestellen (Demo)</button>
+  </form>
+</div>

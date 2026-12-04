@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="de" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WGlück – die App für eure WG</title>
+<meta name="description" content="WGlück organisiert eure WG – Putzplan mit Rotation, gemeinsame Einkaufsliste, Ausgaben teilen und Schwarzes Brett. Fiktives Studienprojekt der TU Wien.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<script>document.documentElement.classList.replace("no-js", "js");</script>
+<script src="assets/js/storage.js" defer></script>
+<script src="assets/js/analytics-mock.js" defer></script>
+<script src="assets/js/consent.js" defer></script>
+<script src="assets/js/nav.js" defer></script>
+<script src="assets/js/cart.js" defer></script>
+<script src="assets/js/form-validate.js" defer></script>
+<script src="assets/js/contact.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-logo" href="index.html">
+      <picture>
+        <source srcset="assets/img/logo-dunkel.svg" media="(prefers-color-scheme: dark)">
+        <img src="assets/img/logo-hell.svg" alt="WGlück – zur Startseite" width="353" height="100">
+      </picture>
+    </a>
+    <button class="nav-toggle btn btn--secondary btn--small" type="button" aria-expanded="false" aria-controls="hauptnavigation"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menü</span></button>
+    <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation" data-open="false">
+      <ul>
+        <li><a data-nav href="index.html" aria-current="page">Start</a></li>
+        <li><a data-nav href="shop.html">Shop &amp; Preise</a></li>
+        <li><a data-nav href="about.html">Über uns</a></li>
+        <li><a data-nav href="kontakt.html">Kontakt &amp; Hilfe</a></li>
+        <li><a data-nav href="warenkorb.html"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4h2.2l2.5 11h10.6L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="16.5" cy="19.5" r="1.5"/></svg><span>Warenkorb</span><span class="cart-count js-only"><span data-cart-count>0</span><span class="visually-hidden"> Artikel</span></span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__inner">
+    <div>
+      <svg class="logo-anim is-playing" id="logo-anim" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 353 100" width="706" height="200" role="img" aria-labelledby="logo-anim-title" focusable="false">
+<title id="logo-anim-title">WGlück</title>
+<path class="chimney" d="M66 12 h11 v22 h-11 z"/><path class="house" d="M50 8 L93 44 L84 44 L84 92 L16 92 L16 44 L7 44 Z" stroke-width="6" stroke-linejoin="round"/><path class="stem" d="M50 66 q2.5 10 10 17"/><g transform="translate(50 65) rotate(0) scale(1.15)"><path class="leaf leaf-t" d="M0 -1 C-1.8 -5 -10 -6.5 -10 -12.5 C-10 -17.5 -3.8 -19.5 0 -14.5 C3.8 -19.5 10 -17.5 10 -12.5 C10 -6.5 1.8 -5 0 -1 Z"/></g><g transform="translate(50 65) rotate(90) scale(1.15)"><path class="leaf leaf-r" d="M0 -1 C-1.8 -5 -10 -6.5 -10 -12.5 C-10 -17.5 -3.8 -19.5 0 -14.5 C3.8 -19.5 10 -17.5 10 -12.5 C10 -6.5 1.8 -5 0 -1 Z"/></g><g transform="translate(50 65) rotate(180) scale(1.15)"><path class="leaf leaf-b" d="M0 -1 C-1.8 -5 -10 -6.5 -10 -12.5 C-10 -17.5 -3.8 -19.5 0 -14.5 C3.8 -19.5 10 -17.5 10 -12.5 C10 -6.5 1.8 -5 0 -1 Z"/></g><g transform="translate(50 65) rotate(270) scale(1.15)"><path class="leaf leaf-l" d="M0 -1 C-1.8 -5 -10 -6.5 -10 -12.5 C-10 -17.5 -3.8 -19.5 0 -14.5 C3.8 -19.5 10 -17.5 10 -12.5 C10 -6.5 1.8 -5 0 -1 Z"/></g>
+<g class="wordmark"><path class="wm-wg" d="M134.44 79L123.29 79L112.66 34.91L123.09 34.91L129.23 65.47L135.69 34.91L146.52 34.91L153.05 65.47L159.19 34.91L169.62 34.91L158.99 79L147.84 79L141.11 47.98L134.44 79M192.26 79.79Q185.79 79.79 181.10 76.99Q176.42 74.18 173.88 69Q171.33 63.82 171.33 56.82Q171.33 49.83 174.17 44.75Q177.01 39.66 182.06 36.89Q187.11 34.12 193.77 34.12Q199.58 34.12 204.24 36.43Q208.89 38.74 211.53 43.23L202.55 46.92Q201.50 45.21 199.29 43.95Q197.07 42.70 193.64 42.70Q190.54 42.70 187.97 44.28Q185.39 45.87 183.87 49Q182.36 52.14 182.36 56.82Q182.36 63.75 185.52 67.48Q188.69 71.21 193.84 71.21Q196.28 71.21 198.53 70.52Q200.77 69.83 202.22 68.18Q203.67 66.53 203.67 63.75L203.67 62.50L193.77 62.50L193.77 54.05L214.10 54.05L214.10 79L207.24 79L205.79 74.12Q201.56 79.79 192.26 79.79"/><path class="wm-rest" d="M237 79L230.60 79Q226.58 79 224.20 78.31Q221.82 77.61 220.80 75.60Q219.78 73.59 219.78 69.76L219.78 34.91L229.81 34.91L229.81 67.12Q229.81 69.43 230.73 70.12Q231.66 70.82 234.17 70.82L237 70.82L237 79M251.85 79.79Q247.50 79.79 245.02 78.17Q242.55 76.56 241.53 73.46Q240.50 70.35 240.50 65.93L240.50 46.26L250.53 46.26L250.53 64.55Q250.53 69.03 251.89 70.52Q253.24 72 255.68 72Q258.65 72 260 70.02Q261.36 68.04 261.36 63.49L261.36 46.26L271.46 46.26L271.46 79L262.74 79L261.36 74.38Q259.91 76.82 257.76 78.31Q255.62 79.79 251.85 79.79M249.68 40.85Q247.76 40.85 246.38 39.50Q244.99 38.15 244.99 36.23Q244.99 34.32 246.38 32.93Q247.76 31.55 249.68 31.55Q251.59 31.55 252.94 32.93Q254.30 34.32 254.30 36.23Q254.30 38.15 252.94 39.50Q251.59 40.85 249.68 40.85M262.48 40.85Q260.57 40.85 259.18 39.50Q257.79 38.15 257.79 36.23Q257.79 34.32 259.18 32.93Q260.57 31.55 262.48 31.55Q264.39 31.55 265.71 32.93Q267.03 34.32 267.03 36.23Q267.03 38.15 265.71 39.50Q264.39 40.85 262.48 40.85M293.17 79.79Q287.76 79.79 284.03 77.61Q280.30 75.44 278.35 71.51Q276.41 67.58 276.41 62.43Q276.41 57.29 278.52 53.42Q280.63 49.56 284.43 47.45Q288.22 45.34 293.17 45.34Q296.01 45.34 298.81 46.13Q301.62 46.92 304.03 48.80Q306.44 50.69 307.95 53.92L299.57 56.96Q298.78 54.84 297.23 53.99Q295.68 53.13 293.76 53.13Q291.98 53.13 290.33 54.02Q288.68 54.91 287.66 56.96Q286.64 59 286.64 62.50Q286.64 66.06 287.69 68.14Q288.75 70.22 290.37 71.11Q291.98 72 293.76 72Q295.88 72 297.33 71.18Q298.78 70.35 299.64 68.90L307.82 71.87Q306.17 74.84 303.73 76.59Q301.29 78.34 298.55 79.07Q295.81 79.79 293.17 79.79M322.47 79L312.44 79L312.44 34.91L322.47 34.91L322.47 58.67L333.43 46.26L345.31 46.26L332.51 59.93L346.30 79L334.42 79L325.91 67.12L322.47 70.75"/></g>
+</svg>
+      <h1 id="hero-title">Gemeinsam wohnen. Einfach geregelt.</h1>
+      <p class="lead">WGlück ist die App für eure Wohngemeinschaft: Putzplan, Einkaufsliste, geteilte Ausgaben und ein Schwarzes Brett – auf iOS, Android und im Web.</p>
+      <div class="btn-row">
+        <a class="btn" href="shop.html">Pakete &amp; Preise ansehen</a>
+        <a class="btn btn--secondary" href="#funktionen">Funktionen ansehen</a>
+      </div>
+      <p class="js-only"><button class="link-button" type="button" data-replay-logo="logo-anim">Logo-Animation erneut abspielen</button></p>
+    </div>
+    <div class="hero__visual">
+      <img src="assets/img/mockup-putzplan.png" width="450" height="900" alt="App-Ansicht „Putzplan“ für Kalenderwoche 49: Küche (Lena) ist erledigt, Bad (Mo) ist heute fällig, Müll rausbringen (Tarek) und Staubsaugen (Jule) sind offen. Darunter der Button „Erledigt!“.">
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="funktionen">
+  <div class="container">
+    <h2 id="funktionen">Alles, was eure WG braucht</h2>
+    <div class="grid">
+      <div class="feature"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 2.5 12.5 12"/><path d="M8 12h9l1.5 9.5h-12z"/><path d="M10.5 16v5.5M14 16v5.5"/></svg><h3>Putzplan mit Rotation</h3><p>Aufgaben wechseln jede Woche automatisch. Erinnerungen per Push – und ein Tipp auf „Erledigt!“ hakt ab.</p></div>
+      <div class="feature"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 13H6.2z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg><h3>Gemeinsame Einkaufsliste</h3><p>Alle sehen in Echtzeit, was fehlt. Wer einkauft, hakt ab – nie wieder doppelte Hafermilch.</p></div>
+      <div class="feature"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="6"/><path d="M14.6 9.6a6 6 0 1 1-5 5"/><path d="M10.5 7a2.5 2.5 0 1 0 0 4M6.5 8.3h3M6.5 9.8h3"/></svg><h3>Ausgaben teilen</h3><p>Belege eintragen, monatlich abrechnen: WGlück zeigt, wer wem wie viel schuldet.</p></div>
+      <div class="feature"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="m7 10.5 2 2 3.5-4M14.5 9.5H17M14.5 12.5H17"/><path d="M8 21h8M12 17v4"/></svg><h3>Schwarzes Brett &amp; Abstimmungen</h3><p>Ankündigungen, Party-Planung und faire Abstimmungen an einem Ort.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="einblick">
+  <div class="container">
+    <h2 id="einblick">Ein Blick in die App</h2>
+    <div class="mockups">
+      <figure>
+        <img src="assets/img/mockup-einkauf.png" width="450" height="900" loading="lazy" alt="App-Ansicht „Einkaufsliste“ mit sechs Einträgen: Hafermilch und Spülmittel sind abgehakt, Nudeln, Tomaten und Klopapier (als dringend markiert) sind offen.">
+        <figcaption>Einkaufsliste</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/mockup-ausgaben.png" width="450" height="900" loading="lazy" alt="App-Ansicht „Ausgaben“ für Dezember: Gesamt 312,40 Euro. Wer schuldet wem: Lena an Tarek 18,20 Euro, Jule an Mo 7,50 Euro, Mo an Lena 4,80 Euro.">
+        <figcaption>Ausgaben teilen</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/mockup-brett.png" width="450" height="900" loading="lazy" alt="App-Ansicht „Schwarzes Brett“: Abstimmung „WG-Party am Samstag?“ mit 3 Ja- und 1 Nein-Stimme sowie eine Notiz zur Heizungswartung am Dienstag.">
+        <figcaption>Schwarzes Brett</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" aria-labelledby="sound-titel">
+  <div class="container">
+    <h2 id="sound-titel">Hörst du das? Das klingt nach „Erledigt!“</h2>
+    <p>Jedes Mal, wenn in WGlück eine Aufgabe abgehakt wird, ertönt unsere Klangmarke: drei aufsteigende Töne (C – E – G), etwa eine Sekunde lang.</p>
+    <div class="sound-player">
+      <button class="btn js-only" type="button" data-play-sound="jingle-start"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Klangmarke „Erledigt!“ abspielen</span></button>
+      <audio id="jingle-start" controls preload="none" aria-label="Klangmarke „Erledigt!“ (Audio-Steuerung)">
+        <source src="assets/audio/jingle-erledigt.ogg" type="audio/ogg">
+        <source src="assets/audio/jingle-erledigt.mp3" type="audio/mpeg">
+        <a href="assets/audio/jingle-erledigt.mp3">Klangmarke herunterladen (MP3)</a>
+      </audio>
+    </div>
+    <p class="muted">Textbeschreibung: drei kurze, helle Glockentöne steigen freundlich an; der letzte klingt sanft aus.</p>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="preise">
+  <div class="container">
+    <h2 id="preise">Preise, die zu einer WG-Kasse passen</h2>
+    <div class="grid">
+      <div class="card"><h3>Basic</h3><p class="price">0 €</p><p>Putzplan und Einkaufsliste für bis zu 4 Mitglieder.</p></div>
+      <div class="card card--highlight"><span class="badge">Beliebt</span><h3>Pro</h3><p class="price">2,99 € <small>pro Monat und WG</small></p><p>oder 29,99 € im Jahr. Kosten teilen, Statistiken, unbegrenzt viele Mitglieder.</p></div>
+      <div class="card"><h3>Lifetime</h3><p class="price">49 € <small>einmalig</small></p><p>Alle Pro-Funktionen dauerhaft – ohne Abo.</p></div>
+      <div class="card"><h3>Studentenheim</h3><p class="price">auf Anfrage</p><p>Sammellizenz für Heime und Träger.</p></div>
+    </div>
+    <p class="muted">Alle Preise inkl. 20 % USt. Es gelten unsere <a href="lizenz.html">Lizenzbedingungen</a>.</p>
+    <p><a class="btn" href="shop.html">Zum Shop</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="alltag">
+  <div class="container grid grid--2">
+    <figure class="photo-figure">
+      <img class="photo" src="assets/img/foto-kueche.jpg" width="1200" height="800" loading="lazy" alt="Platzhalter für ein eigenes Foto: aufgeräumte WG-Küche mit Putzplan am Kühlschrank.">
+      <figcaption>Foto: Platzhalter – wird durch eine eigene Aufnahme ersetzt.</figcaption>
+    </figure>
+    <div>
+      <h2 id="alltag">Weniger Diskussionen, mehr WG-Abende</h2>
+      <p>Wer ist diese Woche mit dem Bad dran? Wer hat das Klopapier bezahlt? WGlück beantwortet die Fragen, über die in WGs am häufigsten gestritten wird – fair, transparent und ohne Zettelwirtschaft.</p>
+      <p>Eure Daten gehören euch: Wir verkaufen keine Daten und zeigen keine Werbung. Mehr dazu in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="newsletter-titel">
+  <div class="container">
+    <h2 id="newsletter-titel">WG-Tipps per Newsletter</h2>
+    <p>Einmal im Monat: neue Funktionen und Tipps für ein entspanntes WG-Leben. Abmeldung jederzeit mit einem Klick.</p>
+    <noscript><p class="notice">Die Newsletter-Anmeldung ist eine Demo und benötigt JavaScript. Es werden keine Daten gesendet.</p></noscript>
+    <form class="form js-only" id="newsletter-form" action="#" method="post">
+      <div class="error-summary" tabindex="-1" hidden></div>
+      <div class="field">
+        <label for="nl-email">E-Mail-Adresse <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+        <span class="hint" id="nl-email-hint">Du bekommst zuerst eine E-Mail mit Bestätigungslink (Double-Opt-In).</span>
+        <input type="email" id="nl-email" name="email" autocomplete="email" required aria-describedby="nl-email-hint nl-email-error">
+        <span class="error-message" id="nl-email-error"></span>
+      </div>
+      <p class="muted">[Platzhalter: Datenschutz-Hinweis zum Newsletter – Text folgt.]</p>
+      <button class="btn" type="submit">Newsletter abonnieren (Demo)</button>
+      <p class="status-msg" role="status" id="newsletter-status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>WGlück GmbH <span class="muted">(fiktiv)</span></h2>
+        <address>
+          Musterhofgasse 12/3, 1050 Wien, Österreich<br>
+          E-Mail: <a href="mailto:kontakt@wglueck.example">kontakt@wglueck.example</a><br>
+          Telefon: <a href="tel:+4310000000">+43&nbsp;1&nbsp;000&nbsp;00&nbsp;00</a>
+        </address>
+      </div>
+      <nav aria-label="Hilfe">
+        <h2>Hilfe</h2>
+        <ul class="footer-links">
+          <li><a data-nav href="kontakt.html">Kontakt &amp; Hilfe</a></li>
+          <li><a href="kontakt.html?betreff=barriere">Barriere melden</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul class="footer-links">
+          <li><a data-nav href="impressum.html">Impressum</a></li>
+          <li><a data-nav href="datenschutz.html">Datenschutz</a></li>
+          <li><a data-nav href="lizenz.html">Lizenzbedingungen (EULA)</a></li>
+          <li><a data-nav href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a data-nav href="credits.html">Credits &amp; Medienlizenzen</a></li>
+          <li><a href="datenschutz.html" data-consent-open>Cookie-Einstellungen</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="fictional-note">Fiktives Unternehmen – Studienprojekt an der TU Wien. Es werden keine echten Produkte verkauft und keine Daten übertragen.</p>
+    <p class="copyright">[Platzhalter: Copyright-Hinweis – Text folgt.]</p>
+  </div>
+</footer>
+<div class="visually-hidden" aria-live="polite" id="live-region"></div>
+<dialog class="cookie-dialog" id="cookie-dialog" aria-labelledby="cookie-title" aria-describedby="cookie-desc">
+  <h2 id="cookie-title" tabindex="-1">Cookie-Einstellungen (Demo)</h2>
+  <p id="cookie-desc">[Platzhalter: Cookie-Hinweis – Text folgt.]</p>
+  <div class="consent-actions">
+    <button class="btn" type="button" data-consent="all">Alle akzeptieren</button>
+    <button class="btn" type="button" data-consent="necessary">Nur notwendige</button>
+    <button class="btn" type="button" data-consent="settings" aria-expanded="false" aria-controls="consent-settings">Einstellungen</button>
+  </div>
+  <form class="consent-settings" id="consent-settings" hidden>
+    <fieldset>
+      <legend>Kategorien</legend>
+      <div class="choice choice--disabled">
+        <input type="checkbox" id="consent-necessary" checked disabled aria-describedby="consent-necessary-desc">
+        <div><label for="consent-necessary">Notwendig (immer aktiv)</label>
+        <span class="choice-desc" id="consent-necessary-desc">[Platzhalter – Text folgt.]</span></div>
+      </div>
+      <div class="choice">
+        <input type="checkbox" id="consent-statistik" name="statistik" aria-describedby="consent-statistik-desc">
+        <div><label for="consent-statistik">Statistik (Matomo, Demo)</label>
+        <span class="choice-desc" id="consent-statistik-desc">[Platzhalter – Text folgt.]</span></div>
+      </div>
+      <div class="choice">
+        <input type="checkbox" id="consent-marketing" name="marketing" aria-describedby="consent-marketing-desc">
+        <div><label for="consent-marketing">Marketing</label>
+        <span class="choice-desc" id="consent-marketing-desc">[Platzhalter – Text folgt.]</span></div>
+      </div>
+    </fieldset>
+    <button class="btn" type="submit">Auswahl speichern</button>
+  </form>
+</dialog>
+</body>
+</html>

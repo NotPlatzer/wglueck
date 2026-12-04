@@ -1,0 +1,119 @@
+---
+title: Start
+description: WGlück organisiert eure WG – Putzplan mit Rotation, gemeinsame Einkaufsliste, Ausgaben teilen und Schwarzes Brett. Fiktives Studienprojekt der TU Wien.
+scripts: form-validate.js contact.js
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__inner">
+    <div>
+      {{> logo-anim}}
+      <h1 id="hero-title">Gemeinsam wohnen. Einfach geregelt.</h1>
+      <p class="lead">WGlück ist die App für eure Wohngemeinschaft: Putzplan, Einkaufsliste, geteilte Ausgaben und ein Schwarzes Brett – auf iOS, Android und im Web.</p>
+      <div class="btn-row">
+        <a class="btn" href="shop.html">Pakete &amp; Preise ansehen</a>
+        <a class="btn btn--secondary" href="#funktionen">Funktionen ansehen</a>
+      </div>
+      <p class="js-only"><button class="link-button" type="button" data-replay-logo="logo-anim">Logo-Animation erneut abspielen</button></p>
+    </div>
+    <div class="hero__visual">
+      <img src="assets/img/mockup-putzplan.png" width="450" height="900" alt="App-Ansicht „Putzplan“ für Kalenderwoche 49: Küche (Lena) ist erledigt, Bad (Mo) ist heute fällig, Müll rausbringen (Tarek) und Staubsaugen (Jule) sind offen. Darunter der Button „Erledigt!“.">
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="funktionen">
+  <div class="container">
+    <h2 id="funktionen">Alles, was eure WG braucht</h2>
+    <div class="grid">
+      <div class="feature">{{icon putzplan}}<h3>Putzplan mit Rotation</h3><p>Aufgaben wechseln jede Woche automatisch. Erinnerungen per Push – und ein Tipp auf „Erledigt!“ hakt ab.</p></div>
+      <div class="feature">{{icon einkauf}}<h3>Gemeinsame Einkaufsliste</h3><p>Alle sehen in Echtzeit, was fehlt. Wer einkauft, hakt ab – nie wieder doppelte Hafermilch.</p></div>
+      <div class="feature">{{icon ausgaben}}<h3>Ausgaben teilen</h3><p>Belege eintragen, monatlich abrechnen: WGlück zeigt, wer wem wie viel schuldet.</p></div>
+      <div class="feature">{{icon brett}}<h3>Schwarzes Brett &amp; Abstimmungen</h3><p>Ankündigungen, Party-Planung und faire Abstimmungen an einem Ort.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="einblick">
+  <div class="container">
+    <h2 id="einblick">Ein Blick in die App</h2>
+    <div class="mockups">
+      <figure>
+        <img src="assets/img/mockup-einkauf.png" width="450" height="900" loading="lazy" alt="App-Ansicht „Einkaufsliste“ mit sechs Einträgen: Hafermilch und Spülmittel sind abgehakt, Nudeln, Tomaten und Klopapier (als dringend markiert) sind offen.">
+        <figcaption>Einkaufsliste</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/mockup-ausgaben.png" width="450" height="900" loading="lazy" alt="App-Ansicht „Ausgaben“ für Dezember: Gesamt 312,40 Euro. Wer schuldet wem: Lena an Tarek 18,20 Euro, Jule an Mo 7,50 Euro, Mo an Lena 4,80 Euro.">
+        <figcaption>Ausgaben teilen</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/mockup-brett.png" width="450" height="900" loading="lazy" alt="App-Ansicht „Schwarzes Brett“: Abstimmung „WG-Party am Samstag?“ mit 3 Ja- und 1 Nein-Stimme sowie eine Notiz zur Heizungswartung am Dienstag.">
+        <figcaption>Schwarzes Brett</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" aria-labelledby="sound-titel">
+  <div class="container">
+    <h2 id="sound-titel">Hörst du das? Das klingt nach „Erledigt!“</h2>
+    <p>Jedes Mal, wenn in WGlück eine Aufgabe abgehakt wird, ertönt unsere Klangmarke: drei aufsteigende Töne (C – E – G), etwa eine Sekunde lang.</p>
+    <div class="sound-player">
+      <button class="btn js-only" type="button" data-play-sound="jingle-start">{{icon ton}}<span>Klangmarke „Erledigt!“ abspielen</span></button>
+      <audio id="jingle-start" controls preload="none" aria-label="Klangmarke „Erledigt!“ (Audio-Steuerung)">
+        <source src="assets/audio/jingle-erledigt.ogg" type="audio/ogg">
+        <source src="assets/audio/jingle-erledigt.mp3" type="audio/mpeg">
+        <a href="assets/audio/jingle-erledigt.mp3">Klangmarke herunterladen (MP3)</a>
+      </audio>
+    </div>
+    <p class="muted">Textbeschreibung: drei kurze, helle Glockentöne steigen freundlich an; der letzte klingt sanft aus.</p>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="preise">
+  <div class="container">
+    <h2 id="preise">Preise, die zu einer WG-Kasse passen</h2>
+    <div class="grid">
+      <div class="card"><h3>Basic</h3><p class="price">0 €</p><p>Putzplan und Einkaufsliste für bis zu 4 Mitglieder.</p></div>
+      <div class="card card--highlight"><span class="badge">Beliebt</span><h3>Pro</h3><p class="price">2,99 € <small>pro Monat und WG</small></p><p>oder 29,99 € im Jahr. Kosten teilen, Statistiken, unbegrenzt viele Mitglieder.</p></div>
+      <div class="card"><h3>Lifetime</h3><p class="price">49 € <small>einmalig</small></p><p>Alle Pro-Funktionen dauerhaft – ohne Abo.</p></div>
+      <div class="card"><h3>Studentenheim</h3><p class="price">auf Anfrage</p><p>Sammellizenz für Heime und Träger.</p></div>
+    </div>
+    <p class="muted">Alle Preise inkl. 20 % USt. Es gelten unsere <a href="lizenz.html">Lizenzbedingungen</a>.</p>
+    <p><a class="btn" href="shop.html">Zum Shop</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="alltag">
+  <div class="container grid grid--2">
+    <figure class="photo-figure">
+      <img class="photo" src="assets/img/foto-kueche.jpg" width="1200" height="800" loading="lazy" alt="Platzhalter für ein eigenes Foto: aufgeräumte WG-Küche mit Putzplan am Kühlschrank.">
+      <figcaption>Foto: Platzhalter – wird durch eine eigene Aufnahme ersetzt.</figcaption>
+    </figure>
+    <div>
+      <h2 id="alltag">Weniger Diskussionen, mehr WG-Abende</h2>
+      <p>Wer ist diese Woche mit dem Bad dran? Wer hat das Klopapier bezahlt? WGlück beantwortet die Fragen, über die in WGs am häufigsten gestritten wird – fair, transparent und ohne Zettelwirtschaft.</p>
+      <p>Eure Daten gehören euch: Wir verkaufen keine Daten und zeigen keine Werbung. Mehr dazu in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="newsletter-titel">
+  <div class="container">
+    <h2 id="newsletter-titel">WG-Tipps per Newsletter</h2>
+    <p>Einmal im Monat: neue Funktionen und Tipps für ein entspanntes WG-Leben. Abmeldung jederzeit mit einem Klick.</p>
+    <noscript><p class="notice">Die Newsletter-Anmeldung ist eine Demo und benötigt JavaScript. Es werden keine Daten gesendet.</p></noscript>
+    <form class="form js-only" id="newsletter-form" action="#" method="post">
+      <div class="error-summary" tabindex="-1" hidden></div>
+      <div class="field">
+        <label for="nl-email">E-Mail-Adresse <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+        <span class="hint" id="nl-email-hint">Du bekommst zuerst eine E-Mail mit Bestätigungslink (Double-Opt-In).</span>
+        <input type="email" id="nl-email" name="email" autocomplete="email" required aria-describedby="nl-email-hint nl-email-error">
+        <span class="error-message" id="nl-email-error"></span>
+      </div>
+      <p class="muted">[Platzhalter: Datenschutz-Hinweis zum Newsletter – Text folgt.]</p>
+      <button class="btn" type="submit">Newsletter abonnieren (Demo)</button>
+      <p class="status-msg" role="status" id="newsletter-status"></p>
+    </form>
+  </div>
+</section>

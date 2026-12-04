@@ -1,0 +1,21 @@
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-logo" href="index.html">
+      <picture>
+        <source srcset="assets/img/logo-dunkel.svg" media="(prefers-color-scheme: dark)">
+        <img src="assets/img/logo-hell.svg" alt="WGlück – zur Startseite" width="353" height="100">
+      </picture>
+    </a>
+    <button class="nav-toggle btn btn--secondary btn--small" type="button" aria-expanded="false" aria-controls="hauptnavigation">{{icon menue}}<span>Menü</span></button>
+    <nav class="site-nav" id="hauptnavigation" aria-label="Hauptnavigation" data-open="false">
+      <ul>
+        <li><a data-nav href="index.html">Start</a></li>
+        <li><a data-nav href="shop.html">Shop &amp; Preise</a></li>
+        <li><a data-nav href="about.html">Über uns</a></li>
+        <li><a data-nav href="kontakt.html">Kontakt &amp; Hilfe</a></li>
+        <li><a data-nav href="warenkorb.html">{{icon warenkorb}}<span>Warenkorb</span><span class="cart-count js-only"><span data-cart-count>0</span><span class="visually-hidden"> Artikel</span></span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

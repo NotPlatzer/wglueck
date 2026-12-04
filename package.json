@@ -1,0 +1,28 @@
+{
+  "name": "wglueck-webshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Statischer Demo-Webshop des fiktiven Start-ups WGlück – Studienprojekt TU Wien",
+  "scripts": {
+    "build": "node build.js",
+    "graphics": "node tools/gen-graphics.js",
+    "jingle": "python tools/gen_jingle.py",
+    "placeholders": "python tools/gen_placeholders.py",
+    "fonts": "node tools/copy-fonts.js",
+    "contrast": "node tools/contrast.js",
+    "validate": "node node_modules/html-validate/bin/html-validate.mjs *.html",
+    "qa": "node tools/qa.js",
+    "pa11y": "node tools/run-pa11y.js",
+    "serve": "node tools/static-server.js 8080"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "@fontsource/atkinson-hyperlegible": "^5.3.0",
+    "html-validate": "^10.0.0",
+    "opentype.js": "^2.0.0",
+    "pa11y-ci": "^4.1.1",
+    "playwright": "^1.65.2",
+    "serve": "^14.2.8"
+  }
+}

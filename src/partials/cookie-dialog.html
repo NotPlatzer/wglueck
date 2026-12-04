@@ -1,0 +1,30 @@
+<dialog class="cookie-dialog" id="cookie-dialog" aria-labelledby="cookie-title" aria-describedby="cookie-desc">
+  <h2 id="cookie-title" tabindex="-1">Cookie-Einstellungen (Demo)</h2>
+  <p id="cookie-desc">[Platzhalter: Cookie-Hinweis – Text folgt.]</p>
+  <div class="consent-actions">
+    <button class="btn" type="button" data-consent="all">Alle akzeptieren</button>
+    <button class="btn" type="button" data-consent="necessary">Nur notwendige</button>
+    <button class="btn" type="button" data-consent="settings" aria-expanded="false" aria-controls="consent-settings">Einstellungen</button>
+  </div>
+  <form class="consent-settings" id="consent-settings" hidden>
+    <fieldset>
+      <legend>Kategorien</legend>
+      <div class="choice choice--disabled">
+        <input type="checkbox" id="consent-necessary" checked disabled aria-describedby="consent-necessary-desc">
+        <div><label for="consent-necessary">Notwendig (immer aktiv)</label>
+        <span class="choice-desc" id="consent-necessary-desc">[Platzhalter – Text folgt.]</span></div>
+      </div>
+      <div class="choice">
+        <input type="checkbox" id="consent-statistik" name="statistik" aria-describedby="consent-statistik-desc">
+        <div><label for="consent-statistik">Statistik (Matomo, Demo)</label>
+        <span class="choice-desc" id="consent-statistik-desc">[Platzhalter – Text folgt.]</span></div>
+      </div>
+      <div class="choice">
+        <input type="checkbox" id="consent-marketing" name="marketing" aria-describedby="consent-marketing-desc">
+        <div><label for="consent-marketing">Marketing</label>
+        <span class="choice-desc" id="consent-marketing-desc">[Platzhalter – Text folgt.]</span></div>
+      </div>
+    </fieldset>
+    <button class="btn" type="submit">Auswahl speichern</button>
+  </form>
+</dialog>

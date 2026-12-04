@@ -1,0 +1,944 @@
+{
+  "datum": "2026-12-04T15:30:21.586Z",
+  "axe": [
+    {
+      "seite": "about.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 51,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "about.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 51,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "barrierefreiheit.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "barrierefreiheit.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "bestellung-abgeschlossen.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "bestellung-abgeschlossen.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "checkout.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "checkout.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "credits.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 46,
+      "unvollstaendig": [
+        "color-contrast"
+      ]
+    },
+    {
+      "seite": "credits.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 46,
+      "unvollstaendig": [
+        "color-contrast"
+      ]
+    },
+    {
+      "seite": "datenschutz.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "datenschutz.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "impressum.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "impressum.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "index.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 47,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "index.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 47,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "kontakt.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 53,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "kontakt.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 53,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "lizenz.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "lizenz.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "shop.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 49,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "shop.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 49,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "warenkorb.html (hell)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "warenkorb.html (dunkel)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 40,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "index.html (Cookie-Dialog offen)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 20,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "index.html (Cookie-Einstellungen offen)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 23,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "warenkorb.html (gefüllt)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 49,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "warenkorb.html (gefüllt, 320 px)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 49,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "checkout.html (Fehlermeldungen)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 45,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "kontakt.html (Fehlermeldungen)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 53,
+      "unvollstaendig": []
+    },
+    {
+      "seite": "index.html (Newsletter-Fehler)",
+      "verstoesse": 0,
+      "regeln": [],
+      "bestanden": 47,
+      "unvollstaendig": []
+    }
+  ],
+  "tests": [
+    {
+      "name": "Skip-Link ist erstes fokussierbares Element und sichtbar",
+      "ok": true,
+      "detail": "{\"tag\":\"a\",\"label\":\"Zum Inhalt springen\",\"id\":\"\",\"outline\":true,\"notObscured\":true}"
+    },
+    {
+      "name": "Skip-Link setzt Fokus auf <main>",
+      "ok": true,
+      "detail": "main"
+    },
+    {
+      "name": "Tab-Reihenfolge index.html",
+      "ok": true,
+      "detail": [
+        "a: Zum Inhalt springen",
+        "a: ",
+        "a: Start",
+        "a: Shop & Preise",
+        "a: Über uns",
+        "a: Kontakt & Hilfe",
+        "a: Warenkorb0 Artikel",
+        "a: Pakete & Preise ansehen",
+        "a: Funktionen ansehen",
+        "button: Logo-Animation erneut abspielen",
+        "button: Klangmarke „Erledigt!“ abspielen",
+        "audio: Klangmarke „Erledigt!“ (Audio-Steuerung)",
+        "audio: Klangmarke „Erledigt!“ (Audio-Steuerung)",
+        "audio: Klangmarke „Erledigt!“ (Audio-Steuerung)",
+        "a: Lizenzbedingungen",
+        "a: Zum Shop",
+        "a: Datenschutzerklärung",
+        "input: nl-email",
+        "button: Newsletter abonnieren (Demo)",
+        "a: kontakt@wglueck.example",
+        "a: +43 1 000 00 00",
+        "a: Kontakt & Hilfe",
+        "a: Barriere melden",
+        "a: Impressum",
+        "a: Datenschutz",
+        "a: Lizenzbedingungen (EULA)",
+        "a: Barrierefreiheit",
+        "a: Credits & Medienlizenzen",
+        "a: Cookie-Einstellungen"
+      ]
+    },
+    {
+      "name": "Tab-Reihenfolge shop.html",
+      "ok": true,
+      "detail": [
+        "a: Zum Inhalt springen",
+        "a: ",
+        "a: Start",
+        "a: Shop & Preise",
+        "a: Über uns",
+        "a: Kontakt & Hilfe",
+        "a: Warenkorb0 Artikel",
+        "button: In den Warenkorb: WGlück Basic",
+        "input: pro-monat",
+        "button: In den Warenkorb: WGlück Pro mit gewählter Abrechn",
+        "button: In den Warenkorb: WGlück Lifetime",
+        "a: Angebot anfragen",
+        "a: Zum Warenkorb",
+        "a: kontakt@wglueck.example",
+        "a: +43 1 000 00 00",
+        "a: Kontakt & Hilfe",
+        "a: Barriere melden",
+        "a: Impressum",
+        "a: Datenschutz",
+        "a: Lizenzbedingungen (EULA)",
+        "a: Barrierefreiheit",
+        "a: Credits & Medienlizenzen",
+        "a: Cookie-Einstellungen"
+      ]
+    },
+    {
+      "name": "Tab-Reihenfolge kontakt.html",
+      "ok": true,
+      "detail": [
+        "a: Zum Inhalt springen",
+        "a: ",
+        "a: Start",
+        "a: Shop & Preise",
+        "a: Über uns",
+        "a: Kontakt & Hilfe",
+        "a: Warenkorb0 Artikel",
+        "input: ct-name",
+        "input: ct-email",
+        "select: Bitte wählen … Frage zur App Bestellung, Rechnung ",
+        "textarea: ct-message",
+        "button: Nachricht senden (Demo)",
+        "a: kontakt@wglueck.example",
+        "a: +43 1 000 00 00",
+        "a: Lizenzbedingungen (EULA)",
+        "a: Datenschutzerklärung",
+        "a: Barriere melden",
+        "a: kontakt@wglueck.example",
+        "a: +43 1 000 00 00",
+        "a: Kontakt & Hilfe",
+        "a: Barriere melden",
+        "a: Impressum",
+        "a: Datenschutz",
+        "a: Lizenzbedingungen (EULA)",
+        "a: Barrierefreiheit",
+        "a: Credits & Medienlizenzen",
+        "a: Cookie-Einstellungen"
+      ]
+    },
+    {
+      "name": "Tab-Reihenfolge about.html",
+      "ok": true,
+      "detail": [
+        "a: Zum Inhalt springen",
+        "a: ",
+        "a: Start",
+        "a: Shop & Preise",
+        "a: Über uns",
+        "a: Kontakt & Hilfe",
+        "a: Warenkorb0 Artikel",
+        "a: Unternehmen",
+        "a: Mission & Zielgruppe",
+        "a: Geschäftsmodell",
+        "a: Team",
+        "a: Unsere Marken",
+        "a: Nizza-Klassifikation",
+        "a: Markenrechtliche Prüfung",
+        "a: Impressum",
+        "a: Credits",
+        "a: Barrierefreiheit",
+        "button: Klangmarke „Erledigt!“ abspielen",
+        "audio: Klangmarke „Erledigt!“ (Audio-Steuerung)",
+        "audio: Klangmarke „Erledigt!“ (Audio-Steuerung)",
+        "audio: Klangmarke „Erledigt!“ (Audio-Steuerung)",
+        "button: Bewegungsmarke abspielen",
+        "a: kontakt@wglueck.example",
+        "a: +43 1 000 00 00",
+        "a: Kontakt & Hilfe",
+        "a: Barriere melden",
+        "a: Impressum",
+        "a: Datenschutz",
+        "a: Lizenzbedingungen (EULA)",
+        "a: Barrierefreiheit",
+        "a: Credits & Medienlizenzen",
+        "a: Cookie-Einstellungen"
+      ]
+    },
+    {
+      "name": "Cookie-Dialog erscheint beim ersten Besuch und erhält den Fokus (Überschrift)",
+      "ok": true,
+      "detail": "cookie-title"
+    },
+    {
+      "name": "Drei Hauptoptionen gleich groß und gleich gestaltet (kein Dark Pattern)",
+      "ok": true,
+      "detail": "188|65|rgb(10, 107, 94)|rgb(255, 255, 255)|18px|700 / 188|65|rgb(10, 107, 94)|rgb(255, 255, 255)|18px|700 / 188|65|rgb(10, 107, 94)|rgb(255, 255, 255)|18px|700"
+    },
+    {
+      "name": "Fokus erreicht keine Inhalte hinter dem modalen Dialog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Escape schließt den Dialog beim ersten Besuch nicht (Wahl nötig, keine Falle)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "„Nur notwendige“ per Tastatur speichert Statistik = aus",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ohne Einwilligung wird kein Matomo-Mock geladen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "„Cookie-Einstellungen“ im Footer öffnet Dialog mit Einstellungen, Fokus auf erster Option",
+      "ok": true,
+      "detail": "consent-statistik"
+    },
+    {
+      "name": "Statistik-Einwilligung per Tastatur speicherbar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Matomo-Mock „lädt“ erst nach Einwilligung (nur console.log)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Nach Schließen kehrt der Fokus zum Auslöser zurück",
+      "ok": true,
+      "detail": "Cookie-Einstellungen"
+    },
+    {
+      "name": "Escape schließt den Dialog nach erfolgter Wahl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "„In den Warenkorb“ per Tastatur, Ansage in Live-Region",
+      "ok": true,
+      "detail": "WGlück Lifetime liegt jetzt im Warenkorb (Menge 1). Warenkorb: 1 Artikel."
+    },
+    {
+      "name": "Warenkorb-Zähler im Header aktualisiert",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Menge erhöhen: Fokus bleibt auf dem Button, Ansage mit neuer Summe",
+      "ok": true,
+      "detail": "Menge von WGlück Lifetime auf 2 geändert. Gesamtsumme: € 98,00."
+    },
+    {
+      "name": "Eingabe über Maximum wird begrenzt und angesagt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Warenkorb in localStorage gespeichert",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Entfernen: Fokus auf Überschrift, Ansage „entfernt“",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Gesperrter localStorage: kein Fehler, Fallback im Speicher funktioniert",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Kontakt: Fehlerzusammenfassung erhält Fokus, 4 Felder aria-invalid",
+      "ok": true,
+      "detail": "div, 4"
+    },
+    {
+      "name": "Kontakt: Seitentitel mit „Fehler:“",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Kontakt: Fehlermeldung über aria-describedby verknüpft",
+      "ok": true,
+      "detail": "Nur für unsere Antwort. Fehler: Bitte gib deine E-Mail-Adresse ein."
+    },
+    {
+      "name": "Link in Fehlerzusammenfassung setzt Fokus ins Feld",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Kontakt: Erfolgsmeldung sichtbar und fokussiert",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Betreff wird aus Link vorbelegt (keine redundante Eingabe)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Checkout ohne Lizenz-Häkchen: 1 Fehler, Zusammenfassung fokussiert",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Checkout: autocomplete für Name und E-Mail",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Checkout: Bestätigungsseite „Demo-Bestellung abgeschlossen“ mit Bestelldetails",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Checkout: Name/E-Mail nicht gespeichert, Warenkorb geleert",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobil: Navigation eingeklappt, Button mit aria-expanded=\"false\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobil: Menü öffnet per Tastatur, aria-expanded=\"true\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobil: Escape schließt Menü, Fokus zurück auf Button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: about.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur about.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: about.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": about.html",
+      "ok": true,
+      "detail": "about.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: about.html",
+      "ok": true,
+      "detail": "Über uns – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: barrierefreiheit.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur barrierefreiheit.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: barrierefreiheit.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": barrierefreiheit.html",
+      "ok": true,
+      "detail": "barrierefreiheit.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: barrierefreiheit.html",
+      "ok": true,
+      "detail": "Erklärung zur Barrierefreiheit – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: bestellung-abgeschlossen.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur bestellung-abgeschlossen.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: bestellung-abgeschlossen.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": bestellung-abgeschlossen.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Eindeutiger Seitentitel: bestellung-abgeschlossen.html",
+      "ok": true,
+      "detail": "Demo-Bestellung abgeschlossen – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: checkout.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur checkout.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: checkout.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": checkout.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Eindeutiger Seitentitel: checkout.html",
+      "ok": true,
+      "detail": "Kasse (Demo) – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: credits.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur credits.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: credits.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": credits.html",
+      "ok": true,
+      "detail": "credits.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: credits.html",
+      "ok": true,
+      "detail": "Credits & Medienlizenzen – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: datenschutz.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur datenschutz.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: datenschutz.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": datenschutz.html",
+      "ok": true,
+      "detail": "datenschutz.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: datenschutz.html",
+      "ok": true,
+      "detail": "Datenschutz – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: impressum.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur impressum.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: impressum.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": impressum.html",
+      "ok": true,
+      "detail": "impressum.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: impressum.html",
+      "ok": true,
+      "detail": "Impressum – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: index.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur index.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": index.html",
+      "ok": true,
+      "detail": "index.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: index.html",
+      "ok": true,
+      "detail": "WGlück – die App für eure WG"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: kontakt.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur kontakt.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: kontakt.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": kontakt.html",
+      "ok": true,
+      "detail": "kontakt.html,kontakt.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: kontakt.html",
+      "ok": true,
+      "detail": "Kontakt & Hilfe – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: lizenz.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur lizenz.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: lizenz.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": lizenz.html",
+      "ok": true,
+      "detail": "lizenz.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: lizenz.html",
+      "ok": true,
+      "detail": "Lizenzbedingungen (EULA) – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: shop.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur shop.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: shop.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": shop.html",
+      "ok": true,
+      "detail": "shop.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: shop.html",
+      "ok": true,
+      "detail": "Shop & Preise – WGlück"
+    },
+    {
+      "name": "Reflow 320 px ohne horizontales Scrollen: warenkorb.html",
+      "ok": true,
+      "detail": "320 / 320 px"
+    },
+    {
+      "name": "Struktur warenkorb.html: lang=de, genau eine h1, keine übersprungenen Ebenen",
+      "ok": true,
+      "detail": "h1=1, skip=false"
+    },
+    {
+      "name": "Zielgröße ≥ 24 px: warenkorb.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "aria-current=\"page\": warenkorb.html",
+      "ok": true,
+      "detail": "warenkorb.html"
+    },
+    {
+      "name": "Eindeutiger Seitentitel: warenkorb.html",
+      "ok": true,
+      "detail": "Warenkorb – WGlück"
+    },
+    {
+      "name": "prefers-reduced-motion: Logo-Animation wird nicht abgespielt",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "name": "Audio: nur mit Steuerung, kein Autoplay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Ohne reduce: Logo-Animation läuft (leaf-open)",
+      "ok": true,
+      "detail": "leaf-open"
+    },
+    {
+      "name": "Ohne JavaScript lesbar und navigierbar: index.html",
+      "ok": true,
+      "detail": "2119 Zeichen"
+    },
+    {
+      "name": "Ohne JavaScript lesbar und navigierbar: shop.html",
+      "ok": true,
+      "detail": "1630 Zeichen"
+    },
+    {
+      "name": "Ohne JavaScript lesbar und navigierbar: kontakt.html",
+      "ok": true,
+      "detail": "877 Zeichen"
+    },
+    {
+      "name": "Interne Links und Ressourcen: 417 geprüft, 0 defekt",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "links": [],
+  "reflow": [
+    {
+      "seite": "about.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "barrierefreiheit.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "bestellung-abgeschlossen.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "checkout.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "credits.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "datenschutz.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "impressum.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "index.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "kontakt.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "lizenz.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "shop.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    },
+    {
+      "seite": "warenkorb.html",
+      "scrollWidth320": 320,
+      "scrollWidthTextabstand": 320
+    }
+  ],
+  "seiten": [
+    "about.html",
+    "barrierefreiheit.html",
+    "bestellung-abgeschlossen.html",
+    "checkout.html",
+    "credits.html",
+    "datenschutz.html",
+    "impressum.html",
+    "index.html",
+    "kontakt.html",
+    "lizenz.html",
+    "shop.html",
+    "warenkorb.html"
+  ],
+  "externeLinks": [
+    "https://www.npmjs.com/package/@fontsource/atkinson-hyperlegible"
+  ],
+  "fehler": 0
+}

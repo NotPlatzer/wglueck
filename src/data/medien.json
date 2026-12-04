@@ -1,0 +1,190 @@
+[
+  {
+    "datei": [
+      "assets/img/logo-hell.svg",
+      "assets/img/logo-dunkel.svg"
+    ],
+    "art": "Grafik (Wortbildmarke)",
+    "titel": "WGlück – Wortbildmarke, Varianten für hellen und dunklen Hintergrund",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js",
+    "quelleUrl": "tools/gen-graphics.js",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "Schriftzug aus Atkinson Hyperlegible Bold in Vektorpfade umgewandelt (nach OFL 1.1 zulässig)",
+    "zweck": "Logo im Seitenkopf, Markendarstellung auf „Über uns“"
+  },
+  {
+    "datei": [
+      "assets/img/bildmarke.svg",
+      "assets/img/bildmarke-dunkel.svg",
+      "assets/img/app-icon.svg",
+      "assets/img/app-icon-512.png",
+      "favicon.svg",
+      "favicon-32.png",
+      "apple-touch-icon.png"
+    ],
+    "art": "Grafik (Bildmarke, App-Icon, Favicon)",
+    "titel": "WGlück – Haus mit Kleeblatt-Fenster",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js",
+    "quelleUrl": "tools/gen-graphics.js",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "–",
+    "zweck": "Favicon, App-Icon, Markendarstellung"
+  },
+  {
+    "datei": [
+      "src/partials/logo-anim.svg",
+      "assets/css/components.css (Animation)"
+    ],
+    "art": "Animation (Bewegungsmarke)",
+    "titel": "WGlück – Logo-Animation „Kleeblatt klappt auf“ (ca. 1,5 s)",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js, CSS-Animation",
+    "quelleUrl": "tools/gen-graphics.js",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "–",
+    "zweck": "Bewegungsmarke auf Startseite und „Über uns“"
+  },
+  {
+    "datei": [
+      "assets/img/icons/*.svg (7 Icons)"
+    ],
+    "art": "Grafik (Icons)",
+    "titel": "Funktions-Icons: Putzplan, Einkauf, Ausgaben, Brett, Warenkorb, Menü, Ton",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js",
+    "quelleUrl": "tools/gen-graphics.js",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "–",
+    "zweck": "Dekorative Icons neben Funktionen und Buttons (keine Icon-Bibliothek verwendet)"
+  },
+  {
+    "datei": [
+      "assets/img/mockup-putzplan.svg/.png",
+      "assets/img/mockup-einkauf.svg/.png",
+      "assets/img/mockup-ausgaben.svg/.png",
+      "assets/img/mockup-brett.svg/.png"
+    ],
+    "art": "Grafik (App-Screenshots als Mockup)",
+    "titel": "App-Ansichten Putzplan, Einkaufsliste, Ausgaben, Schwarzes Brett",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js (SVG, PNG-Export mit Playwright)",
+    "quelleUrl": "tools/gen-graphics.js",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "PNG-Export in 1,5-facher Auflösung; Text in Atkinson Hyperlegible",
+    "zweck": "Produktdarstellung auf Startseite"
+  },
+  {
+    "datei": [
+      "assets/img/illustration-gemeinsam.svg"
+    ],
+    "art": "Grafik (Illustration)",
+    "titel": "Gemeinsam wohnen – drei Häuser mit Sonne",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js",
+    "quelleUrl": "tools/gen-graphics.js",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "–",
+    "zweck": "Dekorative Illustration auf „Über uns“"
+  },
+  {
+    "datei": [
+      "assets/img/avatar-ab.svg",
+      "assets/img/avatar-jm.svg",
+      "assets/img/avatar-sf.svg",
+      "assets/img/avatar-rp.svg"
+    ],
+    "art": "Grafik (Avatare)",
+    "titel": "Initialen-Avatare des (fiktiven) Teams",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js",
+    "quelleUrl": "tools/gen-graphics.js",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "–",
+    "zweck": "Team-Darstellung ohne Fotos realer Personen"
+  },
+  {
+    "datei": [
+      "assets/img/foto-kueche.jpg",
+      "assets/img/foto-einkauf.jpg",
+      "assets/img/foto-wohnzimmer.jpg"
+    ],
+    "art": "Foto",
+    "titel": "WG-Küche, Gemeinsamer Einkauf, WG-Wohnzimmer",
+    "urheber": "Derzeit Platzhalter (tools/gen_placeholders.py); nach Austausch: Eigene Aufnahme, © Felix Platzer",
+    "quelle": "Eigene Aufnahme (ausstehend)",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "TODO: Platzhalter durch eigene Fotos ersetzen; keine erkennbaren Personen",
+    "zweck": "Stimmungsbilder auf Startseite, Shop und „Über uns“"
+  },
+  {
+    "datei": [
+      "assets/audio/jingle-erledigt.mp3",
+      "assets/audio/jingle-erledigt.ogg"
+    ],
+    "art": "Sound (Klangmarke)",
+    "titel": "„Erledigt!“ – drei aufsteigende Töne C5–E5–G5, ca. 1 s",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen_jingle.py (numpy, wave, ffmpeg)",
+    "quelleUrl": "tools/gen_jingle.py",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "Kodierung als MP3 (128 kbit/s) und Ogg Vorbis",
+    "zweck": "Klangmarke auf Startseite und „Über uns“"
+  },
+  {
+    "datei": [
+      "assets/fonts/atkinson-hyperlegible-*.woff2 (6 Dateien)",
+      "assets/fonts/OFL.txt"
+    ],
+    "art": "Schriftart",
+    "titel": "Atkinson Hyperlegible (Regular, Italic, Bold)",
+    "urheber": "Braille Institute of America, Inc. (Design: Applied Design Works)",
+    "quelle": "npm-Paket @fontsource/atkinson-hyperlegible 5.3.0",
+    "quelleUrl": "https://www.npmjs.com/package/@fontsource/atkinson-hyperlegible",
+    "lizenz": "SIL Open Font License 1.1",
+    "lizenzUrl": "assets/fonts/OFL.txt",
+    "aenderungen": "keine; nur die woff2-Dateien der Zeichensätze latin und latin-ext lokal kopiert (tools/copy-fonts.js)",
+    "zweck": "Schrift der gesamten Website, Grundlage des Logo-Schriftzugs"
+  },
+  {
+    "datei": [
+      "*.html",
+      "src/pages/*.html",
+      "docs/*.md"
+    ],
+    "art": "Text",
+    "titel": "Alle Texte der Website und Dokumentation",
+    "urheber": "Felix Platzer (Rechtstexte selbst verfasst; übrige Texte mit KI-Unterstützung, Claude, Anthropic)",
+    "quelle": "Eigene Erstellung",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "–",
+    "zweck": "Inhalte der Website"
+  },
+  {
+    "datei": [
+      "assets/css/*.css",
+      "assets/js/*.js",
+      "build.js",
+      "tools/*"
+    ],
+    "art": "Software (Quellcode)",
+    "titel": "Stylesheets, Skripte, Seitengenerator und Medien-Generatoren",
+    "urheber": "Felix Platzer, mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung",
+    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
+    "lizenzUrl": "credits.html#hinweise",
+    "aenderungen": "–",
+    "zweck": "Darstellung und Demo-Funktionen; Nachweis der Medienerzeugung"
+  }
+]

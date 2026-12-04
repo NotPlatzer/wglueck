@@ -1,0 +1,19 @@
+{
+  "total": 13,
+  "passes": 13,
+  "errors": 0,
+  "results": {
+    "http://localhost:4321/index.html": [],
+    "http://localhost:4321/about.html": [],
+    "http://localhost:4321/barrierefreiheit.html": [],
+    "http://localhost:4321/bestellung-abgeschlossen.html": [],
+    "http://localhost:4321/checkout.html": [],
+    "http://localhost:4321/credits.html": [],
+    "http://localhost:4321/datenschutz.html": [],
+    "http://localhost:4321/impressum.html": [],
+    "http://localhost:4321/kontakt.html": [],
+    "http://localhost:4321/lizenz.html": [],
+    "http://localhost:4321/shop.html": [],
+    "http://localhost:4321/warenkorb.html": []
+  }
+}

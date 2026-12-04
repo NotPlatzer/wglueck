@@ -1,0 +1,105 @@
+---
+title: Shop & Preise
+description: WGlück-Pakete im Überblick – Basic gratis, Pro ab 2,99 € im Monat, Lifetime 49 € und Sammellizenz für Studentenheime. Demo-Shop.
+---
+<div class="container">
+  <h1>Shop &amp; Preise</h1>
+  <p class="lead">Wähle das Paket, das zu eurer WG passt. Ein Paket gilt für eine ganze WG – alle Mitbewohner:innen nutzen es gemeinsam.</p>
+  <div class="notice notice--accent">
+    <p><strong>Demo-Shop:</strong> WGlück ist ein fiktives Unternehmen. Du kannst Produkte in den Warenkorb legen und eine Demo-Bestellung abschließen – es wird nichts verkauft, nichts bezahlt und nichts übertragen.</p>
+  </div>
+  <noscript><p class="notice">Warenkorb und Bestellung sind in dieser Demo mit JavaScript umgesetzt. Ohne JavaScript kannst du alle Informationen lesen, aber nichts in den Warenkorb legen.</p></noscript>
+
+  <p class="status-msg" role="status" id="shop-status"></p>
+
+  <h2 class="visually-hidden">Pakete</h2>
+  <div class="grid">
+    <article class="card" aria-labelledby="p-basic">
+      <h3 id="p-basic">WGlück Basic</h3>
+      <p class="price">0 € <small>dauerhaft gratis</small></p>
+      <ul>
+        <li>Putzplan mit automatischer Rotation</li>
+        <li>Gemeinsame Einkaufsliste</li>
+        <li>Bis zu 4 Mitglieder</li>
+      </ul>
+      <div class="card__footer js-only">
+        <button class="btn btn--block" type="button" data-add="basic">In den Warenkorb<span class="visually-hidden">: WGlück Basic</span></button>
+      </div>
+    </article>
+
+    <article class="card card--highlight" aria-labelledby="p-pro">
+      <span class="badge">Beliebt</span>
+      <h3 id="p-pro">WGlück Pro</h3>
+      <p class="price">ab 2,50 € <small>pro Monat (bei Jahreszahlung)</small></p>
+      <ul>
+        <li>Alles aus Basic</li>
+        <li>Ausgaben teilen &amp; monatlich abrechnen</li>
+        <li>Statistiken (wer putzt wie oft?)</li>
+        <li>Unbegrenzt viele Mitglieder</li>
+      </ul>
+      <fieldset class="js-only">
+        <legend>Abrechnung</legend>
+        <div class="choice"><input type="radio" id="pro-monat" name="pro-abrechnung" value="pro-monat" checked><label for="pro-monat">Monatlich: 2,99 € – monatlich kündbar</label></div>
+        <div class="choice"><input type="radio" id="pro-jahr" name="pro-abrechnung" value="pro-jahr"><label for="pro-jahr">Jährlich: 29,99 € – du sparst 5,89 €</label></div>
+      </fieldset>
+      <p class="no-js-only">Monatlich 2,99 € oder jährlich 29,99 €.</p>
+      <div class="card__footer js-only">
+        <button class="btn btn--block" type="button" data-add="pro">In den Warenkorb<span class="visually-hidden">: WGlück Pro mit gewählter Abrechnung</span></button>
+      </div>
+    </article>
+
+    <article class="card" aria-labelledby="p-lifetime">
+      <h3 id="p-lifetime">WGlück Lifetime</h3>
+      <p class="price">49 € <small>einmalig</small></p>
+      <ul>
+        <li>Alle Pro-Funktionen dauerhaft</li>
+        <li>Kein Abo, keine Verlängerung</li>
+        <li>Gilt für eure WG – auch nach einem Umzug</li>
+      </ul>
+      <div class="card__footer js-only">
+        <button class="btn btn--block" type="button" data-add="lifetime">In den Warenkorb<span class="visually-hidden">: WGlück Lifetime</span></button>
+      </div>
+    </article>
+
+    <article class="card" aria-labelledby="p-heim">
+      <h3 id="p-heim">Studentenheim-Lizenz</h3>
+      <p class="price">auf Anfrage</p>
+      <ul>
+        <li>Pro für alle Wohneinheiten eines Heims</li>
+        <li>Verwaltung durch die Heimleitung</li>
+        <li>Rechnung an den Träger</li>
+      </ul>
+      <div class="card__footer">
+        <a class="btn btn--secondary btn--block" href="kontakt.html?betreff=studentenheim">Angebot anfragen</a>
+      </div>
+    </article>
+  </div>
+
+  <p class="muted">Alle Preise in Euro inkl. 20 % Umsatzsteuer. [Platzhalter: rechtliche Hinweise zum Kauf – Text folgt.]</p>
+  <p class="js-only"><a class="btn" href="warenkorb.html">Zum Warenkorb</a></p>
+
+  <h2 id="vergleich">Pakete im Vergleich</h2>
+  <div class="table-wrap">
+    <table>
+      <caption>Funktionen je Paket</caption>
+      <thead>
+        <tr><th scope="col">Funktion</th><th scope="col">Basic</th><th scope="col">Pro</th><th scope="col">Lifetime</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Putzplan &amp; Erinnerungen</th><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+        <tr><th scope="row">Einkaufsliste</th><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+        <tr><th scope="row">Schwarzes Brett &amp; Abstimmungen</th><td>Ja</td><td>Ja</td><td>Ja</td></tr>
+        <tr><th scope="row">Ausgaben teilen &amp; abrechnen</th><td>Nein</td><td>Ja</td><td>Ja</td></tr>
+        <tr><th scope="row">Statistiken</th><td>Nein</td><td>Ja</td><td>Ja</td></tr>
+        <tr><th scope="row">Mitglieder pro WG</th><td>bis 4</td><td>unbegrenzt</td><td>unbegrenzt</td></tr>
+        <tr><th scope="row">Geräte pro Mitglied</th><td>bis 3</td><td>bis 3</td><td>bis 3</td></tr>
+        <tr><th scope="row">Laufzeit</th><td>unbefristet</td><td>Abo-Laufzeit</td><td>unbefristet</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <figure class="photo-figure">
+    <img class="photo" src="assets/img/foto-einkauf.jpg" width="1200" height="800" loading="lazy" alt="Platzhalter für ein eigenes Foto: Einkaufstasche mit Lebensmitteln auf einem Küchentisch.">
+    <figcaption>Foto: Platzhalter – wird durch eine eigene Aufnahme ersetzt.</figcaption>
+  </figure>
+</div>

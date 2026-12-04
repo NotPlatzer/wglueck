@@ -1,0 +1,150 @@
+/* ==========================================================================
+   WGlück – Design-Tokens (CSS Custom Properties)
+   Alle Farbpaare sind in docs/farben-kontrast.md mit Kontrastwerten dokumentiert
+   (berechnet mit tools/contrast.js, das diese Datei ausliest).
+   ========================================================================== */
+
+/* Schrift: Atkinson Hyperlegible, SIL OFL 1.1, lokal gehostet (assets/fonts/OFL.txt) */
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-ext-400-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* --- Farben: heller Modus ------------------------------------------- */
+  --c-bg: #ffffff;
+  --c-surface: #f3f7f6;
+  --c-surface-2: #e4eeec;
+  --c-border: #687774;
+  --c-text: #17201f;
+  --c-text-muted: #45524f;
+  --c-primary: #0a6b5e;          /* „WGlück-Petrol“ */
+  --c-primary-hover: #075247;
+  --c-on-primary: #ffffff;
+  --c-link: #0a6b5e;
+  --c-link-hover: #075247;
+  --c-accent: #f4a259;           /* „Apricot“ – Akzent, nur als Fläche */
+  --c-on-accent: #17201f;
+  --c-accent-soft: #fdebd8;
+  --c-accent-text: #8a4a0b;
+  --c-focus: #5b2a86;            /* Fokusindikator (Violett) */
+  --c-error: #b3261e;
+  --c-error-bg: #fdecea;
+  --c-success: #1f6b33;
+  --c-success-bg: #e6f4ea;
+  --c-logo-house: #0a6b5e;
+  --c-logo-leaf: #ffffff;
+  --c-logo-chimney: #f4a259;
+  --c-logo-wg: #0a6b5e;
+  --c-logo-rest: #17201f;
+
+  /* --- Typografie ----------------------------------------------------- */
+  --font-sans: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --fs-sm: 0.9375rem;   /* 15 px */
+  --fs-base: 1.125rem;  /* 18 px */
+  --fs-md: 1.25rem;     /* 20 px */
+  --fs-lg: 1.5rem;      /* 24 px */
+  --fs-xl: 1.875rem;    /* 30 px */
+  --fs-2xl: clamp(2rem, 1.4rem + 2.6vw, 3rem);
+  --lh-tight: 1.2;
+  --lh-base: 1.6;
+
+  /* --- Abstände (Spacing-Skala, 4-px-Raster) -------------------------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* --- Formen --------------------------------------------------------- */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --border-w: 2px;
+  --focus-w: 3px;
+  --target-min: 2.75rem; /* 44 px – über dem WCAG-2.5.8-Minimum von 24 px */
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.08), 0 4px 16px rgb(0 0 0 / 0.06);
+  --content-max: 72rem;
+  --text-max: 70ch;
+}
+
+/* --- Farben: dunkler Modus (prefers-color-scheme) ----------------------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-bg: #101817;
+    --c-surface: #172220;
+    --c-surface-2: #22302d;
+    --c-border: #8fa19d;
+    --c-text: #ecf3f1;
+    --c-text-muted: #b8c7c3;
+    --c-primary: #62d1bf;
+    --c-primary-hover: #8be0d1;
+    --c-on-primary: #0b1e1b;
+    --c-link: #7fdccb;
+    --c-link-hover: #a9e9dd;
+    --c-accent: #f4a259;
+    --c-on-accent: #17201f;
+    --c-accent-soft: #3a2a1a;
+    --c-accent-text: #f8c38e;
+    --c-focus: #d9b8ff;
+    --c-error: #ff9a8f;
+    --c-error-bg: #3a1a18;
+    --c-success: #8fd9a1;
+    --c-success-bg: #16301e;
+    --c-logo-house: #62d1bf;
+    --c-logo-leaf: #101817;
+    --c-logo-chimney: #f4a259;
+    --c-logo-wg: #62d1bf;
+    --c-logo-rest: #ecf3f1;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 4px 16px rgb(0 0 0 / 0.3);
+  }
+}
