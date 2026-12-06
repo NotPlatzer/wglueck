@@ -42,7 +42,7 @@ Eine App für Wohngemeinschaften – verfügbar für **iOS, Android und im Web**
 | Paket | Preis (inkl. 20 % USt.) | Leistung |
 |---|---|---|
 | Basic | gratis | Putzplan, Einkaufsliste, bis 4 Mitglieder |
-| Pro | 2,99 €/Monat bzw. 29,99 €/Jahr pro WG | + Kosten teilen, Statistiken, unbegrenzt viele Mitglieder |
+| Pro | 2,99 €/Monat bzw. 29,99 €/Jahr pro WG | + Kosten teilen, Statistiken, bis zu 7 Mitglieder |
 | Lifetime | einmalig 49 € | Pro dauerhaft |
 | Studentenheim-Lizenz | auf Anfrage | Sammellizenz für institutionelle Nutzung |
 
