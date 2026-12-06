@@ -8,8 +8,8 @@
 | **Art** | Selbstbewertung: automatisierte Tests + skriptgesteuerte Tastaturtests + manuelle Sichtprüfung |
 | **Ergebnis** | **0 Verstöße** in axe-core und pa11y, **0 Fehler** in html-validate, **103/103** Funktions- und Tastaturtests bestanden, **0 defekte Links** |
 
-Die Erklärung zur Barrierefreiheit ([`barrierefreiheit.html`](../barrierefreiheit.html)) ist derzeit ein
-Platzhalter und wird von Felix Platzer selbst verfasst; sie muss zu diesem Bericht passen.
+Die Erklärung zur Barrierefreiheit ([`barrierefreiheit.html`](../barrierefreiheit.html)) wurde von
+Felix Platzer selbst verfasst und stützt sich auf diesen Bericht.
 
 ## 1. Eingesetzte Werkzeuge
 

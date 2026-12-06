@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-06T16:54:09.535Z",
+  "datum": "2026-12-06T16:59:38.002Z",
   "axe": [
     {
       "seite": "about.html (hell)",
@@ -851,7 +851,7 @@
       "detail": "877 Zeichen"
     },
     {
-      "name": "Interne Links und Ressourcen: 460 geprüft, 0 defekt",
+      "name": "Interne Links und Ressourcen: 462 geprüft, 0 defekt",
       "ok": true,
       "detail": ""
     }

@@ -51,10 +51,10 @@
   },
   {
     "datei": [
-      "assets/img/icons/*.svg (7 Icons)"
+      "assets/img/icons/*.svg (6 Icons)"
     ],
     "art": "Grafik (Icons)",
-    "titel": "Funktions-Icons: Putzplan, Einkauf, Ausgaben, Brett, Warenkorb, Menü, Ton",
+    "titel": "Funktions-Icons: Putzplan, Einkauf, Ausgaben, Brett, Warenkorb, Menü",
     "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
     "quelle": "Eigene Erstellung: tools/gen-graphics.js",
     "quelleUrl": "tools/gen-graphics.js",
