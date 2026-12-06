@@ -259,9 +259,10 @@ async function focusInfo(page) {
     await p.check('#co-pay-paypal');
     await p.click('#checkout-form button[type="submit"]');
     fi = await focusInfo(p);
-    test('Checkout ohne Lizenz-Häkchen: 1 Fehler, Zusammenfassung fokussiert', fi.tag === 'div' && (await p.textContent('.error-summary')).includes('1 Fehler'));
+    test('Checkout ohne Pflicht-Häkchen: 2 Fehler, Zusammenfassung fokussiert', fi.tag === 'div' && (await p.textContent('.error-summary')).includes('2 Fehler'));
     test('Checkout: autocomplete für Name und E-Mail', (await p.getAttribute('#co-name', 'autocomplete')) === 'name' && (await p.getAttribute('#co-email', 'autocomplete')) === 'email');
     await p.check('#co-eula');
+    await p.check('#co-start');
     await Promise.all([p.waitForURL('**/bestellung-abgeschlossen.html'), p.click('#checkout-form button[type="submit"]')]);
     test('Checkout: Bestätigungsseite „Demo-Bestellung abgeschlossen“ mit Bestelldetails', (await p.textContent('h1')).includes('Demo-Bestellung abgeschlossen') && (await p.isVisible('#order-details')));
     test('Checkout: Name/E-Mail nicht gespeichert, Warenkorb geleert', !(await p.evaluate(() => JSON.stringify(sessionStorage) + JSON.stringify(localStorage))).includes('beispiel.at') && (await p.textContent('[data-cart-count]')) === '0');

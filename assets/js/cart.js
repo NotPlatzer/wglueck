@@ -95,7 +95,7 @@
         '<tbody>' + rows + '</tbody>' +
         '<tfoot><tr><th scope="row" colspan="3">Gesamtsumme (inkl. 20 % USt.)</th><td class="num cart-total" colspan="2">' + euro(api.total()) + '</td></tr></tfoot>' +
         '</table>' +
-        '<p class="muted">Enthaltene Umsatzsteuer: ' + euro(Math.round(api.total() / 6)) + '. [Platzhalter: rechtliche Hinweise zum Abo – Text folgt.]</p>' +
+        '<p class="muted">Enthaltene Umsatzsteuer: ' + euro(Math.round(api.total() / 6)) + '. Das Pro-Abo verlängert sich automatisch und ist jederzeit zum Ende der laufenden Zahlungsperiode kündbar (<a href="lizenz.html">Lizenzbedingungen</a>).</p>' +
         '<div class="btn-row"><a class="btn" href="checkout.html">Zur Kasse</a><a class="btn btn--secondary" href="shop.html">Weiter einkaufen</a></div>';
       if (focusId) {
         var el = document.getElementById(focusId);

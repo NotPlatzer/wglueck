@@ -29,7 +29,8 @@
       { id: "co-pay-card", focusId: "co-pay-card", check: function () {
         return form.querySelector('input[name="zahlungsart"]:checked') ? "" : "Bitte wähle eine Zahlungsart.";
       } },
-      { id: "co-eula", check: function (f) { return f.checked ? "" : "Bitte akzeptiere die Lizenzbedingungen, um die Demo-Bestellung abzuschließen."; } }
+      { id: "co-eula", check: function (f) { return f.checked ? "" : "Bitte akzeptiere die Lizenzbedingungen, um die Demo-Bestellung abzuschließen."; } },
+      { id: "co-start", check: function (f) { return f.checked ? "" : "Bitte bestätige, dass WGlück sofort freigeschaltet werden soll."; } }
     ], function () {
       var pay = form.querySelector('input[name="zahlungsart"]:checked');
       var order = {

@@ -101,10 +101,18 @@
         </div>
         <span class="error-message" id="co-eula-error"></span>
       </div>
-      <p class="notice notice--todo">[Platzhalter: weitere rechtliche Hinweise oder Zustimmungen vor dem Kauf – Text folgt.]</p>
+      <div class="field">
+        <div class="choice">
+          <input type="checkbox" id="co-start" name="sofortstart" required aria-describedby="co-start-hint co-start-error">
+          <label for="co-start">Ich möchte, dass WGlück sofort nach der Bestellung freigeschaltet wird. <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(Pflichtfeld)</span></label>
+        </div>
+        <span class="hint" id="co-start-hint">Als Verbraucher:in kannst du innerhalb von 14 Tagen ohne Angabe von Gründen vom Vertrag zurücktreten (FAGG). Beim Pro-Abo zahlst du bei einem Rücktritt nur den Zeitraum bis dahin. Bei Lifetime verlierst du das Rücktrittsrecht, sobald das Paket freigeschaltet ist.</span>
+        <span class="error-message" id="co-start-error"></span>
+      </div>
+      <p class="muted">Das Pro-Abo verlängert sich automatisch um die gewählte Laufzeit und ist jederzeit zum Ende der laufenden Zahlungsperiode kündbar (<a href="lizenz.html">Lizenzbedingungen</a>, Abschnitt 4 und 5).</p>
     </fieldset>
 
-    <p class="muted">[Platzhalter: Datenschutz-Hinweis zur Bestellung – Text folgt.]</p>
+    <p class="muted">Wir verwenden deinen Namen, deine E-Mail-Adresse und die Zahlungsart nur, um die Bestellung abzuwickeln. Kartendaten und PayPal-Zugangsdaten gibst du direkt beim Zahlungsdienstleister ein; wir erhalten sie nicht. Mehr dazu in der <a href="datenschutz.html#bestellung">Datenschutzerklärung</a>.</p>
     <button class="btn" type="submit">Zahlungspflichtig bestellen (Demo)</button>
   </form>
 </div>
@@ -140,13 +148,13 @@
       </nav>
     </div>
     <p class="fictional-note">Fiktives Unternehmen – Studienprojekt an der TU Wien. Es werden keine echten Produkte verkauft und keine Daten übertragen.</p>
-    <p class="copyright">[Platzhalter: Copyright-Hinweis – Text folgt.]</p>
+    <p class="copyright">© 2026 WGlück GmbH. Alle Rechte vorbehalten. Die Schrift Atkinson Hyperlegible steht unter der SIL Open Font License 1.1 (<a href="credits.html">Credits</a>).</p>
   </div>
 </footer>
 <div class="visually-hidden" aria-live="polite" id="live-region"></div>
 <dialog class="cookie-dialog" id="cookie-dialog" aria-labelledby="cookie-title" aria-describedby="cookie-desc">
   <h2 id="cookie-title" tabindex="-1">Cookie-Einstellungen (Demo)</h2>
-  <p id="cookie-desc">[Platzhalter: Cookie-Hinweis – Text folgt.]</p>
+  <p id="cookie-desc">Wir speichern Daten in deinem Browser. Notwendig sind nur der Warenkorb, deine Auswahl in diesem Dialog und kurz die Bestellübersicht. Statistik und Marketing nutzen wir nur, wenn du zustimmst. Du kannst deine Wahl jederzeit über „Cookie-Einstellungen“ in der Fußzeile ändern. Mehr dazu in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
   <div class="consent-actions">
     <button class="btn" type="button" data-consent="all">Alle akzeptieren</button>
     <button class="btn" type="button" data-consent="necessary">Nur notwendige</button>
@@ -158,17 +166,17 @@
       <div class="choice choice--disabled">
         <input type="checkbox" id="consent-necessary" checked disabled aria-describedby="consent-necessary-desc">
         <div><label for="consent-necessary">Notwendig (immer aktiv)</label>
-        <span class="choice-desc" id="consent-necessary-desc">[Platzhalter – Text folgt.]</span></div>
+        <span class="choice-desc" id="consent-necessary-desc">Speichert den Warenkorb, deine Auswahl in diesem Dialog und kurz die Bestellübersicht. Ohne diese Daten funktioniert der Shop nicht.</span></div>
       </div>
       <div class="choice">
         <input type="checkbox" id="consent-statistik" name="statistik" aria-describedby="consent-statistik-desc">
         <div><label for="consent-statistik">Statistik (Matomo, Demo)</label>
-        <span class="choice-desc" id="consent-statistik-desc">[Platzhalter – Text folgt.]</span></div>
+        <span class="choice-desc" id="consent-statistik-desc">Zählt mit Matomo auf unserem eigenen Server, welche Seiten aufgerufen werden. Die IP-Adresse wird gekürzt, nichts wird an Dritte weitergegeben.</span></div>
       </div>
       <div class="choice">
         <input type="checkbox" id="consent-marketing" name="marketing" aria-describedby="consent-marketing-desc">
         <div><label for="consent-marketing">Marketing</label>
-        <span class="choice-desc" id="consent-marketing-desc">[Platzhalter – Text folgt.]</span></div>
+        <span class="choice-desc" id="consent-marketing-desc">Derzeit setzen wir keine Marketing-Dienste ein. Wenn sich das ändert, fragen wir dich vorher.</span></div>
       </div>
     </fieldset>
     <button class="btn" type="submit">Auswahl speichern</button>

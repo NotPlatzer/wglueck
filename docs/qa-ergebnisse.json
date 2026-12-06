@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-06T15:44:28.190Z",
+  "datum": "2026-12-06T15:56:59.102Z",
   "axe": [
     {
       "seite": "about.html (hell)",
@@ -19,42 +19,42 @@
       "seite": "barrierefreiheit.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "barrierefreiheit.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "bestellung-abgeschlossen.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "bestellung-abgeschlossen.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "checkout.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "checkout.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
@@ -93,14 +93,14 @@
       "seite": "impressum.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 42,
+      "bestanden": 43,
       "unvollstaendig": []
     },
     {
       "seite": "impressum.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 42,
+      "bestanden": 43,
       "unvollstaendig": []
     },
     {
@@ -121,98 +121,102 @@
       "seite": "kontakt.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 53,
+      "bestanden": 54,
       "unvollstaendig": []
     },
     {
       "seite": "kontakt.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 53,
+      "bestanden": 54,
       "unvollstaendig": []
     },
     {
       "seite": "lizenz.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "lizenz.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "shop.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 49,
+      "bestanden": 50,
       "unvollstaendig": []
     },
     {
       "seite": "shop.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 49,
+      "bestanden": 50,
       "unvollstaendig": []
     },
     {
       "seite": "warenkorb.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "warenkorb.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 41,
       "unvollstaendig": []
     },
     {
       "seite": "index.html (Cookie-Dialog offen)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 20,
-      "unvollstaendig": []
+      "bestanden": 21,
+      "unvollstaendig": [
+        "color-contrast"
+      ]
     },
     {
       "seite": "index.html (Cookie-Einstellungen offen)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 23,
-      "unvollstaendig": []
+      "bestanden": 24,
+      "unvollstaendig": [
+        "color-contrast"
+      ]
     },
     {
       "seite": "warenkorb.html (gefüllt)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 49,
+      "bestanden": 50,
       "unvollstaendig": []
     },
     {
       "seite": "warenkorb.html (gefüllt, 320 px)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 49,
+      "bestanden": 50,
       "unvollstaendig": []
     },
     {
       "seite": "checkout.html (Fehlermeldungen)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 45,
+      "bestanden": 46,
       "unvollstaendig": []
     },
     {
       "seite": "kontakt.html (Fehlermeldungen)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 53,
+      "bestanden": 54,
       "unvollstaendig": []
     },
     {
@@ -256,6 +260,7 @@
         "a: Zum Shop",
         "a: Datenschutzerklärung",
         "input: nl-email",
+        "a: Datenschutzerklärung",
         "button: Newsletter abonnieren (Demo)",
         "a: kontakt@wglueck.example",
         "a: +43 1 000 00 00",
@@ -266,7 +271,8 @@
         "a: Lizenzbedingungen (EULA)",
         "a: Barrierefreiheit",
         "a: Credits & Medienlizenzen",
-        "a: Cookie-Einstellungen"
+        "a: Cookie-Einstellungen",
+        "a: Credits"
       ]
     },
     {
@@ -285,6 +291,7 @@
         "button: In den Warenkorb: WGlück Pro mit gewählter Abrechn",
         "button: In den Warenkorb: WGlück Lifetime",
         "a: Angebot anfragen",
+        "a: Lizenzbedingungen (EULA)",
         "a: Zum Warenkorb",
         "a: kontakt@wglueck.example",
         "a: +43 1 000 00 00",
@@ -295,7 +302,8 @@
         "a: Lizenzbedingungen (EULA)",
         "a: Barrierefreiheit",
         "a: Credits & Medienlizenzen",
-        "a: Cookie-Einstellungen"
+        "a: Cookie-Einstellungen",
+        "a: Credits"
       ]
     },
     {
@@ -313,6 +321,7 @@
         "input: ct-email",
         "select: Bitte wählen … Frage zur App Bestellung, Rechnung ",
         "textarea: ct-message",
+        "a: Datenschutzerklärung",
         "button: Nachricht senden (Demo)",
         "a: kontakt@wglueck.example",
         "a: +43 1 000 00 00",
@@ -328,7 +337,8 @@
         "a: Lizenzbedingungen (EULA)",
         "a: Barrierefreiheit",
         "a: Credits & Medienlizenzen",
-        "a: Cookie-Einstellungen"
+        "a: Cookie-Einstellungen",
+        "a: Credits"
       ]
     },
     {
@@ -366,7 +376,8 @@
         "a: Lizenzbedingungen (EULA)",
         "a: Barrierefreiheit",
         "a: Credits & Medienlizenzen",
-        "a: Cookie-Einstellungen"
+        "a: Cookie-Einstellungen",
+        "a: Credits"
       ]
     },
     {
@@ -490,7 +501,7 @@
       "detail": ""
     },
     {
-      "name": "Checkout ohne Lizenz-Häkchen: 1 Fehler, Zusammenfassung fokussiert",
+      "name": "Checkout ohne Pflicht-Häkchen: 2 Fehler, Zusammenfassung fokussiert",
       "ok": true,
       "detail": ""
     },
@@ -847,7 +858,7 @@
     {
       "name": "Ohne JavaScript lesbar und navigierbar: shop.html",
       "ok": true,
-      "detail": "1612 Zeichen"
+      "detail": "1794 Zeichen"
     },
     {
       "name": "Ohne JavaScript lesbar und navigierbar: kontakt.html",
@@ -855,7 +866,7 @@
       "detail": "877 Zeichen"
     },
     {
-      "name": "Interne Links und Ressourcen: 430 geprüft, 0 defekt",
+      "name": "Interne Links und Ressourcen: 460 geprüft, 0 defekt",
       "ok": true,
       "detail": ""
     }
