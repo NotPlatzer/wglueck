@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-06T16:43:05.329Z",
+  "datum": "2026-12-06T16:49:43.073Z",
   "axe": [
     {
       "seite": "about.html (hell)",
@@ -62,18 +62,14 @@
       "verstoesse": 0,
       "regeln": [],
       "bestanden": 46,
-      "unvollstaendig": [
-        "color-contrast"
-      ]
+      "unvollstaendig": []
     },
     {
       "seite": "credits.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
       "bestanden": 46,
-      "unvollstaendig": [
-        "color-contrast"
-      ]
+      "unvollstaendig": []
     },
     {
       "seite": "datenschutz.html (hell)",
@@ -855,12 +851,12 @@
     {
       "name": "Ohne JavaScript lesbar und navigierbar: index.html",
       "ok": true,
-      "detail": "2111 Zeichen"
+      "detail": "2126 Zeichen"
     },
     {
       "name": "Ohne JavaScript lesbar und navigierbar: shop.html",
       "ok": true,
-      "detail": "1794 Zeichen"
+      "detail": "1808 Zeichen"
     },
     {
       "name": "Ohne JavaScript lesbar und navigierbar: kontakt.html",
@@ -868,7 +864,7 @@
       "detail": "877 Zeichen"
     },
     {
-      "name": "Interne Links und Ressourcen: 467 geprüft, 0 defekt",
+      "name": "Interne Links und Ressourcen: 468 geprüft, 0 defekt",
       "ok": true,
       "detail": ""
     }

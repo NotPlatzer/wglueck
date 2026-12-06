@@ -80,7 +80,6 @@ npm run build        # Seiten aus src/ bauen
 npm run fonts        # Schrift aus node_modules nach assets/fonts kopieren
 npm run graphics     # Logos, Icons, Mockups, Favicons (SVG/PNG)
 npm run jingle       # Klangmarke (Python + numpy + ffmpeg)
-npm run placeholders # Foto-Platzhalter (Python + Pillow)
 
 npm run contrast     # Kontrastprüfung → docs/farben-kontrast.md
 npm run validate     # html-validate

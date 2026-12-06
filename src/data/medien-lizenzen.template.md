@@ -8,8 +8,7 @@
 
 | Medienart | Beispiel | Erzeugung |
 |---|---|---|
-| Bilder (Fotos) | `assets/img/foto-*.jpg` | Platzhalter → eigene Aufnahmen (© Felix Platzer) |
-| Grafiken | Logo, Icons, Illustration, Mockups | per Code (`tools/gen-graphics.js`) |
+| Grafiken | Logo, Icons, Illustrationen, Mockups (SVG und PNG) | per Code (`tools/gen-graphics.js`) |
 | Sound | `assets/audio/jingle-erledigt.*` | per Code (`tools/gen_jingle.py`, numpy + ffmpeg) |
 | Schriftart | Atkinson Hyperlegible | SIL OFL 1.1, lokal gehostet |
 | Texte | alle Seiten, EULA, Datenschutz | selbst verfasst (mit KI-Unterstützung) |
@@ -22,9 +21,8 @@
 
 | Skript | Erzeugt |
 |---|---|
-| `tools/gen-graphics.js` | Logos, Bildmarke, App-Icon, Favicon, Icons, Avatare, Illustration, Mockups (SVG + PNG) |
+| `tools/gen-graphics.js` | Logos, Bildmarke, App-Icon, Favicon, Icons, Avatare, Illustrationen, Mockups (SVG + PNG) |
 | `tools/gen_jingle.py` | Klangmarke (siehe [jingle-tonfolge.md](jingle-tonfolge.md)) |
-| `tools/gen_placeholders.py` | Foto-Platzhalter |
 | `tools/copy-fonts.js` | kopiert die Schrift aus dem npm-Paket nach `assets/fonts/` |
 
 ## Urheberrechtliche Hinweise

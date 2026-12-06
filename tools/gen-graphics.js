@@ -1,7 +1,7 @@
 // Erzeugt alle Grafiken von WGlück per Code (Nachweis der eigenen Urheberschaft):
 //  - Wortbildmarke (hell/dunkel), Bildmarke, App-Icon/Favicon (SVG + PNG)
 //  - animierte Bewegungsmarke als Inline-SVG-Partial (src/partials/logo-anim.svg)
-//  - Icons (Strichgrafiken, currentColor), Team-Avatare (Initialen), Illustration
+//  - Icons (Strichgrafiken, currentColor), Team-Avatare (Initialen), Illustrationen (Szenen)
 //  - App-Mockups (Smartphone-Rahmen mit Putzplan, Einkaufsliste, Ausgaben, Schwarzes Brett)
 // Der Schriftzug wird mit opentype.js aus Atkinson Hyperlegible Bold (SIL OFL 1.1) in
 // Pfade umgewandelt, damit die Logo-Dateien ohne Schriftdatei überall gleich aussehen.
@@ -129,6 +129,78 @@ write(path.join(IMG, 'illustration-gemeinsam.svg'), `<svg xmlns="http://www.w3.o
 <g transform="translate(148 52) scale(1.4)">${markSvg(LIGHT)}</g>
 <g transform="translate(286 100) scale(0.95)"><path d="${HOUSE}" fill="#8A4A0B" stroke="#8A4A0B" stroke-width="6" stroke-linejoin="round"/><rect x="28" y="52" width="16" height="16" rx="2" fill="${C.paper}"/><rect x="56" y="52" width="16" height="16" rx="2" fill="${C.paper}"/></g>
 <path d="M120 206 h40 M240 206 h40" stroke="${C.ink}" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+</svg>`);
+
+// Szenen-Illustrationen (3:2) für Startseite, Shop und „Über uns“
+const leafAt = (x, y, rot, s, fill) => `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="${LEAF}" fill="${fill}"/></g>`;
+const plant = (x, y, pot) => `<path d="M${x - 22} ${y} h44 l-6 40 h-32 z" fill="${pot}"/>` +
+  leafAt(x, y, -35, 2.2, C.petrol) + leafAt(x, y, 0, 2.5, '#2F8F7F') + leafAt(x, y, 35, 2.2, C.petrol);
+const check = (x, y) => `<path d="M${x} ${y} l5 5 l10 -11" fill="none" stroke="${C.petrol}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+
+// Küche mit Putzplan am Kühlschrank
+write(path.join(IMG, 'illustration-kueche.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="1200" height="800">
+<rect width="600" height="400" rx="24" fill="${C.surface}"/>
+<rect y="330" width="600" height="70" fill="${C.surface2}"/>
+<rect x="60" y="50" width="150" height="115" rx="8" fill="#DCEFF4" stroke="${C.muted}" stroke-width="5"/>
+<circle cx="170" cy="85" r="18" fill="${C.apricot}"/>
+<path d="M135 52 v110 M62 108 h146" stroke="${C.muted}" stroke-width="4"/>
+<rect x="240" y="50" width="130" height="80" rx="6" fill="#D5E2DF"/><path d="M305 52 v76" stroke="${C.surface}" stroke-width="4"/>
+<circle cx="295" cy="95" r="4" fill="${C.muted}"/><circle cx="315" cy="95" r="4" fill="${C.muted}"/>
+<rect x="40" y="230" width="340" height="100" fill="#D5E2DF"/>
+<rect x="34" y="220" width="352" height="14" rx="4" fill="${C.muted}"/>
+<path d="M140 234 v96 M260 234 v96" stroke="${C.surface}" stroke-width="4"/>
+<circle cx="125" cy="282" r="4" fill="${C.muted}"/><circle cx="275" cy="282" r="4" fill="${C.muted}"/>
+<rect x="160" y="208" width="80" height="12" rx="3" fill="#9FB3AF"/><path d="M220 208 v-22 h-14" fill="none" stroke="#9FB3AF" stroke-width="5" stroke-linecap="round"/>
+${plant(320, 180, C.apricot)}
+<rect x="410" y="90" width="140" height="240" rx="14" fill="${C.paper}" stroke="#C3D2CE" stroke-width="4"/>
+<path d="M412 165 h136" stroke="#C3D2CE" stroke-width="4"/>
+<rect x="420" y="112" width="8" height="34" rx="4" fill="#9FB3AF"/><rect x="420" y="180" width="8" height="44" rx="4" fill="#9FB3AF"/>
+<g transform="rotate(-3 485 245)">
+<rect x="437" y="185" width="96" height="120" rx="4" fill="#FFFDF5" stroke="#E2D6BF" stroke-width="2"/>
+<rect x="447" y="197" width="54" height="7" rx="3" fill="${C.petrol}"/>
+${[0, 1, 2, 3].map((i) => `<rect x="447" y="${217 + i * 21}" width="14" height="14" rx="2" fill="none" stroke="${C.muted}" stroke-width="2"/><rect x="468" y="${221 + i * 21}" width="${[50, 38, 46, 30][i]}" height="6" rx="3" fill="#B8C6C2"/>${i < 3 ? check(448, 225 + i * 21) : ''}`).join('')}
+<circle cx="485" cy="188" r="7" fill="${C.apricot}"/>
+</g>
+</svg>`);
+
+// Einkauf: Tasche mit Lebensmitteln auf dem Tisch
+write(path.join(IMG, 'illustration-einkauf.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="1200" height="800">
+<rect width="600" height="400" rx="24" fill="${C.surface}"/>
+<circle cx="510" cy="80" r="34" fill="${C.apricot}" opacity="0.35"/>
+<rect x="40" y="300" width="520" height="22" rx="6" fill="#B9773A"/>
+<rect x="80" y="322" width="18" height="78" fill="#9A6230"/><rect x="502" y="322" width="18" height="78" fill="#9A6230"/>
+<g transform="rotate(-18 270 140)"><rect x="200" y="122" width="150" height="34" rx="17" fill="#E0A96D"/><path d="M228 128 l12 22 M258 128 l12 22 M288 128 l12 22 M318 128 l12 22" stroke="#C48443" stroke-width="4" stroke-linecap="round"/></g>
+${leafAt(330, 175, -20, 4.2, '#3E8E4F')}${leafAt(345, 178, 15, 3.8, '#4FA562')}
+<rect x="350" y="105" width="34" height="90" rx="8" fill="#8EC3DB"/><rect x="358" y="82" width="18" height="28" rx="4" fill="#8EC3DB"/><rect x="356" y="76" width="22" height="9" rx="3" fill="${C.petrol}"/>
+<path d="M205 180 h190 l-18 120 h-154 z" fill="${C.petrol}"/>
+<path d="M250 182 q0 -55 50 -55 q50 0 50 55" fill="none" stroke="${C.petrol}" stroke-width="9" stroke-linecap="round"/>
+<g transform="translate(270 205) scale(0.6)">${cloverSvg(C.paper)}</g>
+<circle cx="130" cy="278" r="22" fill="#D2544C"/><path d="M130 257 q2 -10 10 -12" fill="none" stroke="#6B4423" stroke-width="3" stroke-linecap="round"/>${leafAt(138, 252, 60, 0.9, '#3E8E4F')}
+<circle cx="172" cy="282" r="18" fill="${C.apricot}"/>
+<g transform="rotate(6 470 270)"><rect x="430" y="232" width="80" height="62" rx="3" fill="${C.paper}" stroke="#D5DEDB" stroke-width="2"/>
+${[0, 1, 2, 3].map((i) => `<rect x="440" y="${244 + i * 11}" width="${[44, 56, 36, 50][i]}" height="5" rx="2" fill="#B8C6C2"/>`).join('')}</g>
+</svg>`);
+
+// Wohnzimmer mit Sofa, Lampe und Pflanze
+write(path.join(IMG, 'illustration-wohnzimmer.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="1200" height="800">
+<rect width="600" height="400" rx="24" fill="${C.surface}"/>
+<rect y="310" width="600" height="90" fill="${C.surface2}"/>
+<ellipse cx="300" cy="360" rx="220" ry="28" fill="${C.apricot}" opacity="0.4"/>
+<rect x="240" y="60" width="120" height="90" rx="6" fill="${C.paper}" stroke="${C.muted}" stroke-width="5"/>
+<g transform="translate(270 72) scale(0.6)">${markSvg({ house: C.petrol, leaf: C.paper, chimney: C.apricot })}</g>
+<rect x="150" y="190" width="300" height="80" rx="22" fill="${C.petrol}"/>
+<rect x="130" y="240" width="340" height="60" rx="18" fill="#0D7F70"/>
+<rect x="115" y="215" width="40" height="90" rx="18" fill="${C.petrol}"/><rect x="445" y="215" width="40" height="90" rx="18" fill="${C.petrol}"/>
+<rect x="150" y="300" width="12" height="18" fill="${C.muted}"/><rect x="438" y="300" width="12" height="18" fill="${C.muted}"/>
+<rect x="175" y="205" width="62" height="50" rx="14" fill="${C.apricot}" transform="rotate(-8 206 230)"/>
+<rect x="362" y="205" width="62" height="50" rx="14" fill="#5B2A86" transform="rotate(8 393 230)"/>
+<path d="M540 330 v-200" stroke="${C.muted}" stroke-width="5"/><ellipse cx="540" cy="332" rx="26" ry="6" fill="${C.muted}"/>
+<circle cx="540" cy="135" r="44" fill="${C.apricot}" opacity="0.25"/>
+<path d="M512 140 l10 -40 h36 l10 40 z" fill="${C.apricot}"/>
+${plant(60, 268, '#8A4A0B')}
+<rect x="235" y="318" width="130" height="12" rx="4" fill="#B9773A"/><rect x="245" y="330" width="8" height="26" fill="#9A6230"/><rect x="347" y="330" width="8" height="26" fill="#9A6230"/>
+<rect x="262" y="298" width="22" height="20" rx="3" fill="${C.paper}"/><path d="M284 303 q9 0 9 6 q0 6 -9 6" fill="none" stroke="${C.paper}" stroke-width="3"/>
+<rect x="305" y="308" width="44" height="10" rx="2" fill="#5B2A86"/>
 </svg>`);
 
 // ---------------------------------------------------------------- Mockups

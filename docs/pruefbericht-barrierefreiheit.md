@@ -112,9 +112,8 @@ Fehlerzustände gut erkennbar.
 2. **WAVE**-Prüfung im Browser ist noch durchzuführen.
 3. Demo-Funktionen benötigen JavaScript (ohne JS: Hinweise statt Formularen).
 4. App-Mockups enthalten Text als Bild (mit vollständigen Alternativtexten).
-5. Platzhalter-Fotos werden noch durch eigene Aufnahmen ersetzt (Alt-Texte dann anpassen).
-6. Darstellung der nativen Audio-Steuerelemente hängt vom Browser ab.
-7. Automatisierte Tests decken nur Chromium ab; Firefox und Safari wurden nicht automatisiert geprüft.
+5. Darstellung der nativen Audio-Steuerelemente hängt vom Browser ab.
+6. Automatisierte Tests decken nur Chromium ab; Firefox und Safari wurden nicht automatisiert geprüft.
 
 Diese Punkte stehen auch in der Erklärung zur Barrierefreiheit. Nach dem Screenreader- und
 WAVE-Test: Ergebnis hier ergänzen und in `src/pages/barrierefreiheit.html` Status und Datum

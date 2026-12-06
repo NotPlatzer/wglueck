@@ -113,18 +113,19 @@
   },
   {
     "datei": [
-      "assets/img/foto-kueche.jpg",
-      "assets/img/foto-einkauf.jpg",
-      "assets/img/foto-wohnzimmer.jpg"
+      "assets/img/illustration-kueche.svg",
+      "assets/img/illustration-einkauf.svg",
+      "assets/img/illustration-wohnzimmer.svg"
     ],
-    "art": "Foto",
-    "titel": "WG-Küche, Gemeinsamer Einkauf, WG-Wohnzimmer",
-    "urheber": "Derzeit Platzhalter (tools/gen_placeholders.py); nach Austausch: Eigene Aufnahme, © Felix Platzer",
-    "quelle": "Eigene Aufnahme (ausstehend)",
+    "art": "Grafik (Illustration)",
+    "titel": "Szenen: WG-Küche mit Putzplan, Einkauf, WG-Wohnzimmer",
+    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
+    "quelle": "Eigene Erstellung: tools/gen-graphics.js",
     "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
     "lizenzUrl": "credits.html#hinweise",
-    "aenderungen": "TODO: Platzhalter durch eigene Fotos ersetzen; keine erkennbaren Personen",
-    "zweck": "Stimmungsbilder auf Startseite, Shop und „Über uns“"
+    "aenderungen": "–",
+    "zweck": "Stimmungsbilder auf Startseite, Shop und „Über uns“",
+    "quelleUrl": "tools/gen-graphics.js"
   },
   {
     "datei": [

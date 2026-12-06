@@ -7,7 +7,6 @@
     "build": "node build.js",
     "graphics": "node tools/gen-graphics.js",
     "jingle": "python tools/gen_jingle.py",
-    "placeholders": "python tools/gen_placeholders.py",
     "fonts": "node tools/copy-fonts.js",
     "contrast": "node tools/contrast.js",
     "validate": "node node_modules/html-validate/bin/html-validate.mjs *.html",
