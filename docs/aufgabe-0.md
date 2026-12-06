@@ -35,7 +35,7 @@ Eine App für Wohngemeinschaften – verfügbar für **iOS, Android und im Web**
 | UID | ATU00000000 (fiktiv) |
 | Kontakt | kontakt@wglueck.example, +43 1 000 00 00 (fiktiv; `.example` ist eine reservierte Domain) |
 
-**Barrierefreiheitsgesetz:** _Platzhalter – Text folgt._
+**Barrierefreiheitsgesetz:** Das [BaFG](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012316) gilt für WGlück. Der Verkauf von Lizenzen über den Webshop an Verbraucher ist eine Dienstleistung im elektronischen Geschäftsverkehr (§ 2 Abs. 2 Z 6, § 3 Z 27 BaFG). Die Ausnahme für Kleinstunternehmen (§ 6 BaFG) greift nicht: Kleinstunternehmen sind Unternehmen mit weniger als zehn Beschäftigten (§ 3 Z 19), WGlück hat 14. Daraus folgen die Barrierefreiheitsanforderungen nach § 4 Abs. 3 und Anlage 1 sowie die Informationspflicht nach § 14 Abs. 2 und Anlage 3, umgesetzt in der [Erklärung zur Barrierefreiheit](../barrierefreiheit.html). Zuständige Marktüberwachungsbehörde ist das Sozialministeriumservice (§ 21), Verbraucher können dort Hinweise einbringen (§ 35).
 
 ## Geschäftsmodell (Freemium)
 

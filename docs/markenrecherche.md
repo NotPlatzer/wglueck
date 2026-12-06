@@ -17,9 +17,12 @@
 
 | Nr. | Suchbegriff / Bild | Datenbank | Klassen | Datum | Treffer | Bewertung | Screenshot |
 |---|---|---|---|---|---|---|---|
-| 1 | | | | | | | |
-| 2 | | | | | | | |
-| 3 | | | | | | | |
+| 1 | WGlück (Marke und Inhaber) | WIPO Madrid Monitor | alle (kein Filter) | 06.12.2026 | 0 | | [Screenshot](markenrecherche/2026-12-06-madrid-monitor-wglueck.png) |
+| 2 | WGlück | EUIPO eSearch plus | alle (kein Filter) | 06.12.2026 | 0 | | [Screenshot](markenrecherche/2026-12-06-euipo-esearch-wglueck.png) |
+| 3 | WGlück (Suchart „Contains“) | TMview | alle (kein Filter) | 06.12.2026 | 0 | | [Screenshot](markenrecherche/2026-12-06-tmview-wglueck.png) |
+| 4 | | | | | | | |
+| 5 | | | | | | | |
+| 6 | | | | | | | |
 
 ## Ergebnis
 
