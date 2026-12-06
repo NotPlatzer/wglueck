@@ -139,7 +139,7 @@ async function focusInfo(page) {
         const key = info.tag + '|' + info.label + '|' + info.id;
         if (order.length && order[0] === key) break; // einmal herum
         order.push(key);
-        if (!info.notObscured || (!info.outline && info.tag !== 'main' && info.tag !== 'audio')) bad.push(info);
+        if (!info.notObscured || (!info.outline && info.tag !== 'main')) bad.push(info);
       }
       results.tests.push({ name: `Tab-Reihenfolge ${f}`, ok: bad.length === 0, detail: order.map((o) => o.split('|').slice(0, 2).join(': ')) });
       test(`Tab-Reihenfolge ${f}: ${order.length} Stopps, Fokus immer sichtbar und nicht verdeckt`, bad.length === 0, bad.length ? JSON.stringify(bad.slice(0, 3)) : '');
@@ -321,8 +321,6 @@ async function focusInfo(page) {
     await p.goto(BASE + 'index.html');
     const anim = await p.$eval('.logo-anim .leaf-t', (el) => getComputedStyle(el).animationName);
     test('prefers-reduced-motion: Logo-Animation wird nicht abgespielt', anim === 'none', anim);
-    const a = await p.$$eval('audio', (els) => els.every((e) => e.controls && !e.autoplay));
-    test('Audio: nur mit Steuerung, kein Autoplay', a);
     await p.context().close();
     const n = await newPage(browser);
     await n.goto(BASE + 'index.html');

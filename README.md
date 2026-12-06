@@ -14,8 +14,8 @@ Wohngemeinschaften (Putzplan, Einkaufsliste, Ausgaben teilen, Schwarzes Brett). 
 |---|---|---|---|
 | 0 | Fiktives Unternehmen | [`about.html`](about.html) | [`docs/aufgabe-0.md`](docs/aufgabe-0.md) |
 | 1 | Barrierefreiheit (WCAG 2.2 AA) | [`barrierefreiheit.html`](barrierefreiheit.html), umgesetzt auf allen Seiten | [`docs/pruefbericht-barrierefreiheit.md`](docs/pruefbericht-barrierefreiheit.md), [`docs/farben-kontrast.md`](docs/farben-kontrast.md), [`docs/screenshots/`](docs/screenshots/) |
-| 2 | Medien und Urheberrecht | [`credits.html`](credits.html), Medien auf [`index.html`](index.html) | [`docs/medien-lizenzen.md`](docs/medien-lizenzen.md), [`docs/jingle-tonfolge.md`](docs/jingle-tonfolge.md), Skripte in [`tools/`](tools/) |
-| 3 | Marken (Wortbildmarke, Klangmarke, Bewegungsmarke, Nizza-Klassen) | [`about.html#marken`](about.html#marken) | [`docs/markenrecherche.md`](docs/markenrecherche.md) |
+| 2 | Medien und Urheberrecht | [`credits.html`](credits.html), Medien auf [`index.html`](index.html) | [`docs/medien-lizenzen.md`](docs/medien-lizenzen.md), Skripte in [`tools/`](tools/) |
+| 3 | Marken (Wortbildmarke, Bildmarke, Bewegungsmarke, Nizza-Klassen) | [`about.html#marken`](about.html#marken) | [`docs/markenrecherche.md`](docs/markenrecherche.md) |
 | 4 | Lizenz (EULA) | [`lizenz.html`](lizenz.html), Checkbox im [`checkout.html`](checkout.html) | – |
 | 5 | Datenschutz | [`datenschutz.html`](datenschutz.html), Cookie-Dialog auf jeder Seite | – |
 | 6 | Kontakt und Impressum | [`kontakt.html`](kontakt.html), [`impressum.html`](impressum.html) | – |
@@ -24,7 +24,7 @@ Wohngemeinschaften (Putzplan, Einkaufsliste, Ausgaben teilen, Schwarzes Brett). 
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Startseite: Hero mit Bewegungsmarke, Funktionen, App-Mockups, Klangmarke, Preise, Newsletter (Mock) |
+| `index.html` | Startseite: Hero mit Bewegungsmarke, Funktionen, App-Mockups, Preise, Newsletter (Mock) |
 | `shop.html` | Pakete Basic, Pro (monatlich/jährlich), Lifetime, Studentenheim; Vergleichstabelle |
 | `warenkorb.html` | Warenkorb (localStorage mit Fallback, Ansagen per `aria-live`) |
 | `checkout.html` | Demo-Checkout (Name, E-Mail, Zahlungsart, Lizenz-Checkbox) |
@@ -45,8 +45,8 @@ Wohngemeinschaften (Putzplan, Einkaufsliste, Ausgaben teilen, Schwarzes Brett). 
 ├─ src/partials/          Header, Footer, Cookie-Dialog, animiertes Logo
 ├─ src/data/medien.json   eine Quelle für credits.html und docs/medien-lizenzen.md
 ├─ build.js               Seitengenerator (Node, ohne Abhängigkeiten)
-├─ assets/css|js|fonts|img|audio
-├─ tools/                 Generatoren für Grafiken, Jingle, Platzhalter; QA-Skripte
+├─ assets/css|js|fonts|img
+├─ tools/                 Generatoren für Grafiken; QA-Skripte
 ├─ docs/                  Projektdokumentation, Prüfbericht, Screenshots
 ├─ .nojekyll              GitHub Pages ohne Jekyll ausliefern
 └─ favicon.svg, favicon-32.png, apple-touch-icon.png
@@ -79,7 +79,6 @@ npx playwright install chromium
 npm run build        # Seiten aus src/ bauen
 npm run fonts        # Schrift aus node_modules nach assets/fonts kopieren
 npm run graphics     # Logos, Icons, Mockups, Favicons (SVG/PNG)
-npm run jingle       # Klangmarke (Python + numpy + ffmpeg)
 
 npm run contrast     # Kontrastprüfung → docs/farben-kontrast.md
 npm run validate     # html-validate

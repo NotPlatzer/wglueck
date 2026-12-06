@@ -106,7 +106,6 @@ const icons = {
   brett: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="m7 10.5 2 2 3.5-4M14.5 9.5H17M14.5 12.5H17"/><path d="M8 21h8M12 17v4"/>',
   warenkorb: '<path d="M2.5 4h2.2l2.5 11h10.6L20.5 8H6"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="16.5" cy="19.5" r="1.5"/>',
   menue: '<path d="M4 6h16M4 12h16M4 18h16"/>',
-  ton: '<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>',
 };
 for (const [n, b] of Object.entries(icons)) write(path.join(ICONS, `${n}.svg`), icon(b));
 

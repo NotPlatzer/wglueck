@@ -10,7 +10,6 @@ Die Zusammenfassung steht auf der Website unter [Über uns](../about.html#nizza)
 |---|---|
 | Wortbildmarke „WGlück“ | `assets/img/logo-hell.svg`, `assets/img/logo-dunkel.svg` |
 | Bildmarke (Haus mit Kleeblatt) | `assets/img/app-icon.svg` |
-| Klangmarke „Erledigt!“ | `assets/audio/jingle-erledigt.mp3` |
 | Bewegungsmarke | `src/partials/logo-anim.svg` |
 
 ## Suchprotokoll
@@ -39,7 +38,7 @@ Bewusst nicht gewählt:
 - **Klasse 35:** Der Webshop verkauft nur das eigene Produkt. Klasse 35 erfasst den Handel mit Waren *anderer*; für den Verkauf eigener Software ist sie nicht nötig. Auch „Ausgaben teilen“ ist keine Buchhaltungsdienstleistung für Dritte, sondern eine Funktion der Software (Klasse 9/42).
 - **Klasse 36:** WGlück rechnet nur aus, wer wem wie viel schuldet. Es wird kein Geld überwiesen oder verwaltet, also keine Finanzdienstleistung.
 
-Dieselben drei Klassen gelten für alle vier Marken (Wortbildmarke, Bildmarke, Klangmarke, Bewegungsmarke), weil alle für dieselbe App stehen.
+Dieselben drei Klassen gelten für alle drei Marken (Wortbildmarke, Bildmarke, Bewegungsmarke), weil alle für dieselbe App stehen.
 
 ## Ergebnis
 
@@ -51,6 +50,6 @@ Dieselben drei Klassen gelten für alle vier Marken (Wortbildmarke, Bildmarke, K
 
 1. ähnliche Zeichen, z. B. „WG Glück“, „WG-Glück“ oder Marken mit „Glück“ in den Klassen 9, 38 und 42 (TMview, Suchart „Fuzzy“),
 2. Bildmarken mit Haus und Kleeblatt (Wiener Klassifikation, Kategorie 7 „Bauwerke“ und Kategorie 5 „Pflanzen“),
-3. Klang- und Bewegungsmarken: Diese lassen sich in den Datenbanken nicht nach Inhalt durchsuchen, sondern nur über Markenform und Klassen eingrenzen.
+3. Bewegungsmarken: Diese lassen sich in den Datenbanken nicht nach Inhalt durchsuchen, sondern nur über Markenform und Klassen eingrenzen.
 
 **Empfehlung:** Die Recherche spricht nicht gegen eine Anmeldung. Vor der Anmeldung sollten die drei offenen Suchen nachgeholt werden (Zeilen 4 bis 6 im Suchprotokoll). Angemeldet wird in den Klassen 9, 38 und 42, zuerst als österreichische Marke beim Österreichischen Patentamt; für Deutschland später als Unionsmarke beim EUIPO, für die Schweiz über das Madrider System.

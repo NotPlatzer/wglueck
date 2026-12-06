@@ -9,7 +9,7 @@ Eine App für Wohngemeinschaften – verfügbar für **iOS, Android und im Web**
 
 | Funktion | Beschreibung |
 |---|---|
-| Putzplan | automatische Rotation der Aufgaben (wöchentlich), Push-Erinnerungen, Abhaken mit „Erledigt!“-Sound |
+| Putzplan | automatische Rotation der Aufgaben (wöchentlich), Push-Erinnerungen, Abhaken mit einem Klick |
 | Einkaufsliste | gemeinsame Liste in Echtzeit, Abhaken beim Einkauf |
 | Ausgaben teilen | Belege erfassen, monatliche Abrechnung: „Wer schuldet wem wie viel?“ |
 | Schwarzes Brett | Ankündigungen und Abstimmungen |

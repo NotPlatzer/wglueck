@@ -1,4 +1,4 @@
-/* WGlück – mobile Navigation (Burger-Menü) mit aria-expanded, Logo-Animation, Klangmarke */
+/* WGlück – mobile Navigation (Burger-Menü) mit aria-expanded, Logo-Animation */
 (function () {
   "use strict";
   document.addEventListener("DOMContentLoaded", function () {
@@ -28,17 +28,6 @@
         svg.classList.remove("is-playing");
         void svg.getBoundingClientRect(); // Reflow, damit die Animation neu startet
         svg.classList.add("is-playing");
-      });
-    });
-
-    /* Klangmarke: Button mit Beschriftung spielt das <audio>-Element (das zusätzlich eigene Steuerelemente hat) */
-    Array.prototype.forEach.call(document.querySelectorAll("[data-play-sound]"), function (btn) {
-      var audio = document.getElementById(btn.getAttribute("data-play-sound"));
-      if (!audio) return;
-      btn.addEventListener("click", function () {
-        audio.currentTime = 0;
-        var p = audio.play();
-        if (p && p.catch) p.catch(function () { window.WG.announce("Der Ton konnte nicht abgespielt werden."); });
       });
     });
   });

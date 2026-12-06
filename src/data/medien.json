@@ -129,21 +129,6 @@
   },
   {
     "datei": [
-      "assets/audio/jingle-erledigt.mp3",
-      "assets/audio/jingle-erledigt.ogg"
-    ],
-    "art": "Sound (Klangmarke)",
-    "titel": "„Erledigt!“ – drei aufsteigende Töne C5–E5–G5, ca. 1 s",
-    "urheber": "Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic)",
-    "quelle": "Eigene Erstellung: tools/gen_jingle.py (numpy, wave, ffmpeg)",
-    "quelleUrl": "tools/gen_jingle.py",
-    "lizenz": "Eigenes Werk – alle Rechte vorbehalten",
-    "lizenzUrl": "credits.html#hinweise",
-    "aenderungen": "Kodierung als MP3 (128 kbit/s) und Ogg Vorbis",
-    "zweck": "Klangmarke auf Startseite und „Über uns“"
-  },
-  {
-    "datei": [
       "assets/fonts/atkinson-hyperlegible-*.woff2 (6 Dateien)",
       "assets/fonts/OFL.txt"
     ],

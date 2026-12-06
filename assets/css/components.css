@@ -339,8 +339,6 @@ details {
 summary { cursor: pointer; font-weight: 700; min-height: var(--target-min); display: flex; align-items: center; }
 details[open] summary { margin-bottom: var(--space-2); }
 
-.sound-player { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-.sound-player audio { max-width: 100%; }
 
 .mockups { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
 .mockups figure { margin: 0; text-align: center; }

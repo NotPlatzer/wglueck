@@ -6,7 +6,7 @@
 | **Standard** | WCAG 2.2, Konformitätsstufe AA; EN 301 549 V3.2.1 (Web) |
 | **Datum** | 3. Dezember 2026 |
 | **Art** | Selbstbewertung: automatisierte Tests + skriptgesteuerte Tastaturtests + manuelle Sichtprüfung |
-| **Ergebnis** | **0 Verstöße** in axe-core und pa11y, **0 Fehler** in html-validate, **104/104** Funktions- und Tastaturtests bestanden, **0 defekte Links** |
+| **Ergebnis** | **0 Verstöße** in axe-core und pa11y, **0 Fehler** in html-validate, **103/103** Funktions- und Tastaturtests bestanden, **0 defekte Links** |
 
 Die Erklärung zur Barrierefreiheit ([`barrierefreiheit.html`](../barrierefreiheit.html)) ist derzeit ein
 Platzhalter und wird von Felix Platzer selbst verfasst; sie muss zu diesem Bericht passen.
@@ -54,11 +54,11 @@ mit offenem Cookie-Dialog.
 
 ### 2.4 Linkprüfung – 0 defekte Links
 
-510 interne Verweise (Seiten, Anker, Bilder, Medien, Schriften) geprüft. Externe Links
+460 interne Verweise (Seiten, Anker, Bilder, Medien, Schriften) geprüft. Externe Links
 (nur Verweise, keine eingebundenen Ressourcen): RIS, Datenschutzbehörde, GitHub-Datenschutz,
 Sozialministeriumservice, npm.
 
-### 2.5 Tastatur, Fokus und Interaktion (Auszug der 104 Tests)
+### 2.5 Tastatur, Fokus und Interaktion (Auszug der 103 Tests)
 
 | WCAG | Test | Ergebnis |
 |---|---|---|
@@ -83,7 +83,6 @@ Sozialministeriumservice, npm.
 | 2.4.2 | Eindeutige Seitentitel („Datenschutz – WGlück“ …) | ✅ |
 | 2.4.8 (AAA, freiwillig) / 3.2.3 | `aria-current="page"` in Header- und Footer-Navigation | ✅ |
 | 2.3.3, 2.2.2 | `prefers-reduced-motion`: Logo-Animation wird nicht abgespielt; Animation < 5 s | ✅ |
-| 1.4.2 | Audio nur mit Steuerung, kein Autoplay | ✅ |
 | – (Progressive Enhancement) | Ohne JavaScript: Inhalte und Navigation vollständig verfügbar | ✅ |
 | 3.2.6 | „Kontakt & Hilfe“ auf jeder Seite an derselben Stelle (Header-Navigation und Footer „Hilfe“) | ✅ (Partials) |
 | 3.3.8 | Keine Anmeldung, kein CAPTCHA | ✅ (n/a) |
@@ -112,8 +111,7 @@ Fehlerzustände gut erkennbar.
 2. **WAVE**-Prüfung im Browser ist noch durchzuführen.
 3. Demo-Funktionen benötigen JavaScript (ohne JS: Hinweise statt Formularen).
 4. App-Mockups enthalten Text als Bild (mit vollständigen Alternativtexten).
-5. Darstellung der nativen Audio-Steuerelemente hängt vom Browser ab.
-6. Automatisierte Tests decken nur Chromium ab; Firefox und Safari wurden nicht automatisiert geprüft.
+5. Automatisierte Tests decken nur Chromium ab; Firefox und Safari wurden nicht automatisiert geprüft.
 
 Diese Punkte stehen auch in der Erklärung zur Barrierefreiheit. Nach dem Screenreader- und
 WAVE-Test: Ergebnis hier ergänzen und in `src/pages/barrierefreiheit.html` Status und Datum

@@ -9,7 +9,6 @@
 | Medienart | Beispiel | Erzeugung |
 |---|---|---|
 | Grafiken | Logo, Icons, Illustrationen, Mockups (SVG und PNG) | per Code (`tools/gen-graphics.js`) |
-| Sound | `assets/audio/jingle-erledigt.*` | per Code (`tools/gen_jingle.py`, numpy + ffmpeg) |
 | Schriftart | Atkinson Hyperlegible | SIL OFL 1.1, lokal gehostet |
 | Texte | alle Seiten, EULA, Datenschutz | selbst verfasst (mit KI-Unterstützung) |
 
@@ -25,7 +24,6 @@
 | `assets/img/illustration-gemeinsam.svg` | Grafik (Illustration) | Gemeinsam wohnen – drei Häuser mit Sonne | Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic) | [Eigene Erstellung: tools/gen-graphics.js](../tools/gen-graphics.js) | [Eigenes Werk – alle Rechte vorbehalten](../credits.html#hinweise) | – | Dekorative Illustration auf „Über uns“ |
 | `assets/img/avatar-ab.svg`<br>`assets/img/avatar-jm.svg`<br>`assets/img/avatar-sf.svg`<br>`assets/img/avatar-rp.svg` | Grafik (Avatare) | Initialen-Avatare des (fiktiven) Teams | Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic) | [Eigene Erstellung: tools/gen-graphics.js](../tools/gen-graphics.js) | [Eigenes Werk – alle Rechte vorbehalten](../credits.html#hinweise) | – | Team-Darstellung ohne Fotos realer Personen |
 | `assets/img/illustration-kueche.svg`<br>`assets/img/illustration-einkauf.svg`<br>`assets/img/illustration-wohnzimmer.svg` | Grafik (Illustration) | Szenen: WG-Küche mit Putzplan, Einkauf, WG-Wohnzimmer | Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic) | [Eigene Erstellung: tools/gen-graphics.js](../tools/gen-graphics.js) | [Eigenes Werk – alle Rechte vorbehalten](../credits.html#hinweise) | – | Stimmungsbilder auf Startseite, Shop und „Über uns“ |
-| `assets/audio/jingle-erledigt.mp3`<br>`assets/audio/jingle-erledigt.ogg` | Sound (Klangmarke) | „Erledigt!“ – drei aufsteigende Töne C5–E5–G5, ca. 1 s | Felix Platzer, per Code erzeugt mit KI-Unterstützung (Claude, Anthropic) | [Eigene Erstellung: tools/gen_jingle.py (numpy, wave, ffmpeg)](../tools/gen_jingle.py) | [Eigenes Werk – alle Rechte vorbehalten](../credits.html#hinweise) | Kodierung als MP3 (128 kbit/s) und Ogg Vorbis | Klangmarke auf Startseite und „Über uns“ |
 | `assets/fonts/atkinson-hyperlegible-*.woff2 (6 Dateien)`<br>`assets/fonts/OFL.txt` | Schriftart | Atkinson Hyperlegible (Regular, Italic, Bold) | Braille Institute of America, Inc. (Design: Applied Design Works) | [npm-Paket @fontsource/atkinson-hyperlegible 5.3.0](https://www.npmjs.com/package/@fontsource/atkinson-hyperlegible) | [SIL Open Font License 1.1](../assets/fonts/OFL.txt) | keine; nur die woff2-Dateien der Zeichensätze latin und latin-ext lokal kopiert (tools/copy-fonts.js) | Schrift der gesamten Website, Grundlage des Logo-Schriftzugs |
 | `*.html`<br>`src/pages/*.html`<br>`docs/*.md` | Text | Alle Texte der Website und Dokumentation | Felix Platzer (Rechtstexte selbst verfasst; übrige Texte mit KI-Unterstützung, Claude, Anthropic) | Eigene Erstellung | [Eigenes Werk – alle Rechte vorbehalten](../credits.html#hinweise) | – | Inhalte der Website |
 | `assets/css/*.css`<br>`assets/js/*.js`<br>`build.js`<br>`tools/*` | Software (Quellcode) | Stylesheets, Skripte, Seitengenerator und Medien-Generatoren | Felix Platzer, mit KI-Unterstützung (Claude, Anthropic) | Eigene Erstellung | [Eigenes Werk – alle Rechte vorbehalten](../credits.html#hinweise) | – | Darstellung und Demo-Funktionen; Nachweis der Medienerzeugung |
@@ -36,7 +34,6 @@
 | Skript | Erzeugt |
 |---|---|
 | `tools/gen-graphics.js` | Logos, Bildmarke, App-Icon, Favicon, Icons, Avatare, Illustrationen, Mockups (SVG + PNG) |
-| `tools/gen_jingle.py` | Klangmarke (siehe [jingle-tonfolge.md](jingle-tonfolge.md)) |
 | `tools/copy-fonts.js` | kopiert die Schrift aus dem npm-Paket nach `assets/fonts/` |
 
 ## Urheberrechtliche Hinweise
