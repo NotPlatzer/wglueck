@@ -1,5 +1,5 @@
 {
-  "datum": "2026-12-04T15:30:21.586Z",
+  "datum": "2026-12-06T15:44:28.190Z",
   "axe": [
     {
       "seite": "about.html (hell)",
@@ -79,28 +79,28 @@
       "seite": "datenschutz.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 43,
       "unvollstaendig": []
     },
     {
       "seite": "datenschutz.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 43,
       "unvollstaendig": []
     },
     {
       "seite": "impressum.html (hell)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 42,
       "unvollstaendig": []
     },
     {
       "seite": "impressum.html (dunkel)",
       "verstoesse": 0,
       "regeln": [],
-      "bestanden": 40,
+      "bestanden": 42,
       "unvollstaendig": []
     },
     {
@@ -842,12 +842,12 @@
     {
       "name": "Ohne JavaScript lesbar und navigierbar: index.html",
       "ok": true,
-      "detail": "2119 Zeichen"
+      "detail": "2111 Zeichen"
     },
     {
       "name": "Ohne JavaScript lesbar und navigierbar: shop.html",
       "ok": true,
-      "detail": "1630 Zeichen"
+      "detail": "1612 Zeichen"
     },
     {
       "name": "Ohne JavaScript lesbar und navigierbar: kontakt.html",
@@ -855,7 +855,7 @@
       "detail": "877 Zeichen"
     },
     {
-      "name": "Interne Links und Ressourcen: 417 geprüft, 0 defekt",
+      "name": "Interne Links und Ressourcen: 430 geprüft, 0 defekt",
       "ok": true,
       "detail": ""
     }
@@ -938,7 +938,9 @@
     "warenkorb.html"
   ],
   "externeLinks": [
-    "https://www.npmjs.com/package/@fontsource/atkinson-hyperlegible"
+    "https://www.dsb.gv.at",
+    "https://www.npmjs.com/package/@fontsource/atkinson-hyperlegible",
+    "https://www.ris.bka.gv.at"
   ],
   "fehler": 0
 }

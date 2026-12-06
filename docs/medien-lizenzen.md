@@ -2,7 +2,7 @@
 
 > Diese Datei wird von `build.js` aus `src/data/medien.json` erzeugt – dieselbe Quelle wie die
 > Tabelle auf [`credits.html`](../credits.html). Änderungen bitte in `medien.json` vornehmen und
-> `node build.js` ausführen. Stand: 3. Dezember 2026
+> `node build.js` ausführen. Stand: 6. Dezember 2026
 
 ## Medienarten im Projekt
 

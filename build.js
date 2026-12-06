@@ -16,7 +16,7 @@ const path = require('path');
 
 const ROOT = __dirname;
 const SRC = path.join(ROOT, 'src');
-const STAND = '3. Dezember 2026';
+const STAND = new Date().toLocaleDateString('de-AT', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const partial = (name) => {
   for (const ext of ['.html', '.svg']) {
